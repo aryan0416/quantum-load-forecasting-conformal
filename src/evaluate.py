@@ -89,7 +89,8 @@ def region_eval(region):
             if m in ("hybrid", "gbm", "mlp"):
                 for g_ in GAMMAS:
                     yy, f, q, path, cap = intervals(p, c, a, "aci", g_)
-                    gm.append(dict(region=region, model=m, seed=int(s), level=round(1 - a, 2), gamma=g_, capped=cap,
+                    mc = pd.Series(np.abs(yy - f) <= q).groupby(month).mean()[pd.Series(month).value_counts() > 48]
+                    gm.append(dict(region=region, model=m, seed=int(s), level=round(1 - a, 2), gamma=g_, capped=cap, worst_month_cov=mc.min(),
                                    **C.interval_metrics(yy, f, q, a)))
     # significance: loss averaged over seeds, then over local days; HAC lag 7 days
     sig = []
@@ -112,6 +113,25 @@ def region_eval(region):
     return pt, iv, mo, hr, gm, sig
 
 
+def hourwise(region):
+    """Exploratory check added after the main results: split conformal calibrated per local hour of day."""
+    p = read(region); rows, by = [], []
+    hod = (p.datetime_utc - pd.Timedelta(hours=1)).dt.tz_localize("UTC").dt.tz_convert(D.REGIONS[region]).dt.hour.to_numpy()
+    ca, te = (p.split == "cal").to_numpy(), (p.split == "test").to_numpy(); y = p.actual.to_numpy()
+    for c in [c for c in p.columns if "|" in c and c.split("|")[0] in MAIN]:
+        m, s = c.split("|"); e = np.abs(y - p[c].to_numpy())
+        for scheme in ("one width", "width per hour"):
+            q = np.empty(len(p))
+            for h in range(24):
+                k = ca & (hod == h) if scheme != "one width" else ca
+                q[hod == h] = C.quantile(np.sort(e[k]), 0.1)
+            hit = pd.Series((e <= q)[te]).groupby(hod[te]).mean()
+            rows.append(dict(region=region, model=m, seed=int(s), scheme=scheme, worst_hour_cov=hit.min(),
+                             **C.interval_metrics(y[te], p[c].to_numpy()[te], q[te], 0.1)))
+            by += [dict(region=region, model=m, seed=int(s), scheme=scheme, hour=h, coverage=v) for h, v in hit.items()]
+    return rows, by
+
+
 def noise_eval(region):
     p = read(region, "_noise"); rows = []
     te = (p.split == "test").to_numpy()
@@ -131,6 +151,9 @@ def noise_eval(region):
 def main():
     with ProcessPoolExecutor(2) as ex:
         ev = list(ex.map(region_eval, D.REGIONS)); nz = list(ex.map(noise_eval, D.REGIONS))
+    hw = [hourwise(r) for r in D.REGIONS]
+    pd.DataFrame([x for a, _ in hw for x in a]).to_csv(RES / "hourwise.csv", index=False)
+    pd.DataFrame([x for _, b in hw for x in b]).to_csv(RES / "hourwise_by_hour.csv", index=False)
     names = ["point_metrics", "interval_metrics", "coverage_by_month", "coverage_by_hour", "aci_gamma"]
     for i, n in enumerate(names):
         rows = [r for e in ev for r in e[i]]

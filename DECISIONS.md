@@ -13,4 +13,7 @@
 | 9 | ACI step 0.005 fixed in advance; sensitivity reported. Errors enter 24 h late. Unbounded intervals are truncated at the largest calibration score and counted. | Matches real availability of outcomes. |
 | 10 | Significance: test on daily mean loss differences, HAC lag 7, Holm correction within region and loss. | Hourly errors are strongly autocorrelated. |
 | 11 | Missing or implausible demand is filled from one week earlier for use as a lag, and never scored. | Causal and simple. |
-| 12 | Work is on branch `chapter-draft`; `main` is untouched apart from what was already there. | Leaves the merge to the author. |
+| 12 | Work is on branch `chapter-draft`, pushed after each step. | Leaves merging to the author. |
+| 13 | Two checks were added after the test results were known: the ACI step-size table and hour-of-day calibration. Both are labelled as such in the chapter. | They answer obvious reader questions but are exploratory. |
+| 14 | Parameter p enters after training only. | Represents a model trained in simulation and deployed on a noisy device. |
+| 15 | 35 sources are cited and 11 more are logged in `literature.csv` with the reason for leaving them out. | Keeps the list within the planned 25-35. |

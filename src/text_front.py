@@ -3,8 +3,8 @@ TITLE = ("How Reliable Are Quantum-Enhanced Load Forecasts? Conformal Prediction
          "Hybrid Quantum-Classical Models in Smart Energy Networks")
 
 INTRO = [
-"Power system operators commit generating units, buy reserves and schedule maintenance on the strength of load forecasts made hours or days ahead. A single number is a poor basis for those choices, because the cost of an error depends on its size and direction. Reviews of the field have argued for some time that ageing infrastructure, market competition and renewable integration make probabilistic load forecasts more valuable than point forecasts alone [@hong].",
-"Quantum machine learning has now entered this area. Small parameterised quantum circuits, trained together with classical layers, have been applied to laboratory loads [@habibi] and to national demand [@curiel], and quantum reservoirs have been tested on city and country load series [@odo]. These studies mostly ask one question: is the average error lower? An operator needs a second answer as well. If the forecast comes with a 90% interval, does the interval contain the realised load 90% of the time, and does that still hold when the quantum processor is noisy or when demand changes?",
+"Power system operators commit generating units, buy reserves and schedule maintenance on the strength of load forecasts made hours or days ahead. A single number is a poor basis for those choices, because the cost of an error depends on its size and direction. A review of the field argues that ageing infrastructure, market competition and renewable integration make probabilistic load forecasts more valuable than point forecasts alone [@hong].",
+"Quantum machine learning has now entered this area. Hybrid networks that join small quantum circuits to classical layers have been applied to laboratory loads [@habibi] and to national demand [@curiel], and quantum reservoirs have been tested on city and country load series [@odo]. These studies mostly ask one question: is the average error lower? An operator needs a second answer as well. If the forecast comes with a 90% interval, does the interval contain the realised load 90% of the time, and does that still hold when the quantum processor is noisy or when demand changes?",
 "This chapter studies both questions on public hourly demand data for two United States regions. A four-qubit hybrid network is compared with classical models that range from a weekly naive rule to gradient boosting, including controls with almost exactly the same number of trainable parameters. Every forecaster is then wrapped in the same two conformal procedures, so that differences in interval quality can be traced to the forecaster and not to the way uncertainty is attached to it. Three research questions guide the work:",
 ]
 RQS = [
@@ -20,7 +20,7 @@ BG1 = [
 ]
 BG2 = [
 "Conformal prediction turns any point forecaster into an interval forecaster by using past errors as a yardstick. In the split version, a model is fitted on one part of the data, absolute errors are collected on a separate calibration part, and a suitable quantile of those errors becomes the half-width of every new interval. If calibration and test points are exchangeable, the interval has finite-sample marginal coverage at the chosen level whatever the model or the error distribution [@lei]. The guarantee is marginal: it holds on average over all hours, not for each hour of the day or each season.",
-"Exchangeability means that the joint distribution of the data does not change when their order is changed. Electricity demand violates it in at least three ways: consecutive errors are correlated, error size varies with season and time of day, and the level and shape of demand drift over the years. Under such conditions the split conformal guarantee no longer applies, and realised coverage can fall below or rise above the target [@barber]. Adaptive Conformal Inference (ACI) responds by treating the miscoverage level as a quantity to be tracked online. It is raised slightly after a hit and lowered after a miss, which steers the long-run miss rate to the target without assuming exchangeability [@gibbs]. This is a statement about the average over a long period. It does not promise the target coverage in a particular week, and the result depends on the step size, whose effect on dependent data has been analysed for electricity prices [@zaffran].",
+"Exchangeability means that the joint distribution of the data does not change when their order is changed. Electricity demand violates it in at least three ways: consecutive errors are correlated, error size varies with season and time of day, and the level and shape of demand drift over the years. Under such conditions the split conformal guarantee no longer applies [@barber], and realised coverage can fall below or rise above the target. Adaptive Conformal Inference (ACI) responds by treating the miscoverage level as a quantity to be tracked online. It is raised slightly after a hit and lowered after a miss, which steers the long-run miss rate to the target without assuming exchangeability [@gibbs]. This is a statement about the average over a long period. It does not promise the target coverage in a particular week, and the result depends on the step size, whose effect on dependent data has been analysed for electricity prices [@zaffran].",
 ]
 
 RELATED = [
@@ -32,15 +32,15 @@ RELATED = [
 ]
 GAP_HEAD = ["Study", "Task and data", "Quantum model", "Size-matched classical control", "Noise tested", "Conformal intervals"]
 GAP_ROWS = [
-["Habibi et al. [@habibi]", "Load, laboratory", "Hybrid network", "Not stated*", "Not stated*", "Not stated*"],
+["Habibi et al. [@habibi]", "Load, laboratory", "Hybrid network", "Not stated†", "Not stated†", "Not stated†"],
 ["Curiël et al. [@curiel]", "Load, Netherlands", "4-qubit QLSTM", "No", "No", "No"],
 ["Odo et al. [@odo]", "Load, Tetouan and Spain", "7-qubit reservoir", "No", "Yes", "No"],
 ["Moola et al. [@moola]", "Solar irradiance, 8 sites", "Several, 4-qubit", "Yes", "No", "No"],
-["Park and Simeone [@park]", "Classification, regression", "Several", "Not stated*", "Yes", "Split type"],
+["Park and Simeone [@park]", "Classification, regression", "Several", "Not stated†", "Yes", "Split type"],
 ["Spencer et al. [@spencer]", "Synthetic regression", "Sampled circuit", "No", "Yes, hardware", "Adaptive"],
 ["This chapter", "Load, two US regions", "4-qubit hybrid", "Yes", "Yes, simulated", "Split and adaptive"],
 ]
-GAP_NOTE = "*Only the abstract was available, and it does not say. For [@curiel] and [@moola] the last part of the article text was not accessible, so “No” means not found in the text read."
+GAP_NOTE = "†Only the abstract was available, and it does not say. For [@curiel] and [@moola] the last part of the article text was not accessible, so “No” means not found in the text read."
 
 METHOD_TASK = [
 "The target is the demand $y_t$ of hour $t$, forecast from information available up to hour $t-24$. Each hour is a separate direct forecast with a fixed 24 h horizon. All learned models predict the scaled change from the same hour one week earlier,",
@@ -61,17 +61,17 @@ METHOD_C = [
 METHOD_CP = [
 "Let $\\hat{y}_i$ be a forecast and $S_i=|y_i-\\hat{y}_i|$ its absolute error on the $n$ calibration hours. Split conformal prediction [@lei] uses the half-width",
 "that is, the $\\lceil (n+1)(1-\\alpha)\\rceil$-th smallest calibration error, and issues the interval $[\\hat{y}_t-\\hat{q}_{\\alpha},\\ \\hat{y}_t+\\hat{q}_{\\alpha}]$ for every test hour. ACI [@gibbs] keeps the same calibration errors but replaces $\\alpha$ by a level $\\alpha_t$ that is updated as outcomes arrive. Because the outcome of hour $t-24$ is the latest one known when the forecast for hour $t$ is issued, the update is",
-"where $e_{t-24}$ is 1 if the interval of hour $t-24$ missed and 0 otherwise. The step was fixed at $\\gamma=0.005$ before any test result was seen, and other values are examined afterwards. When $\\alpha_t$ falls so low that the required quantile exceeds all calibration errors, the formal interval is unbounded. The largest calibration error is issued instead and these hours are counted, because truncation weakens the long-run guarantee.",
+"where $e_{t-24}$ is 1 if the interval of hour $t-24$ missed and 0 otherwise; hours that are not scored trigger no update. The step was fixed at $\\gamma=0.005$ before any test result was seen, and other values are examined afterwards. When $\\alpha_t$ falls so low that the required quantile exceeds all calibration errors, the formal interval is unbounded. The largest calibration error is issued instead and these hours are counted, because truncation weakens the long-run guarantee.",
 ]
 EQ_SPLIT = r"\hat{q}_{\alpha}=S_{(\lceil (n+1)(1-\alpha)\rceil)}"
 EQ_ACI = r"\alpha_{t}=\alpha_{t-1}+\gamma(\alpha-e_{t-24})"
 
 METRICS = [
 "Point accuracy is measured by the mean absolute error (MAE), the root mean squared error (RMSE) and the mean absolute scaled error (MASE), which divides the MAE by the in-sample MAE of a naive forecast [@hyndman]; the weekly naive rule on the training block is used here. Intervals are judged by empirical coverage, mean width and the Winkler or interval score [@gneiting]. For an interval $[l,u]$ at level $1-\\alpha$ the score is",
-"averaged over hours, where $(\\cdot)_+$ denotes the positive part. Lower values are better, since narrow intervals are rewarded and misses are penalised in proportion to their distance.",
+"averaged over hours. Lower values are better, since narrow intervals are rewarded and misses are penalised in proportion to their distance.",
 "Differences between the hybrid model and each comparator were tested in the Diebold–Mariano framework, which compares forecasts and not the models behind them [@diebold]. Hourly losses were averaged over seeds and then over local days, and the mean daily difference was tested with a heteroskedasticity- and autocorrelation-consistent variance [@newey] using seven daily lags. Holm’s step-down procedure [@holm] adjusts the seven comparisons made within each region and loss function. Confidence intervals for coverage come from a moving-block bootstrap with seven-day blocks and 2,000 resamples.",
 ]
-EQ_WINK = r"W_{\alpha}(l,u;y)=(u-l)+\frac{2}{\alpha}(l-y)_{+}+\frac{2}{\alpha}(y-u)_{+}"
+EQ_WINK = r"W_{\alpha}(l,u;y)=(u-l)+\frac{2}{\alpha}\max(0,\ l-y)+\frac{2}{\alpha}\max(0,\ y-u)"
 
 DATA = [
 "Hourly demand comes from Form EIA-930, in which United States balancing authorities report operating data; demand is defined there as metered net generation minus net interchange, and the agency itself advises caution because values are published largely as reported [@eia930]. The copy used here is the versioned Parquet release of the Public Utility Data Liberation project, distributed under a CC-BY-4.0 licence [@pudl]. Two regions were chosen before any model was run: ISO New England (ISNE), where average demand changed little over the study period, and the Electric Reliability Council of Texas (ERCOT), where it grew. In ERCOT, average hourly load reached a record 74.5 GW in one week of August 2026 [@ercot].",

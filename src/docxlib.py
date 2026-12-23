@@ -36,6 +36,10 @@ def omml(latex_list):
     blob = subprocess.run(["pandoc", "-f", "markdown", "-t", "docx", "-o", "-"], input=md.encode(),
                           capture_output=True, check=True).stdout
     root = etree.fromstring(zipfile.ZipFile(io.BytesIO(blob)).read("word/document.xml"))
+    order = {"dPr": ["begChr", "sepChr", "endChr", "grow", "shp", "ctrlPr"], "rPr": ["lit", "nor", "scr", "sty", "brk", "aln"]}
+    for tag, seq in order.items():                      # pandoc emits some children out of schema order
+        for e in root.iter(f"{{{M}}}{tag}"):
+            e[:] = sorted(e, key=lambda x: seq.index(etree.QName(x).localname))
     got = list(root.iter(f"{{{M}}}oMath"))
     assert len(got) == len(latex_list)
     return dict(zip(latex_list, got))
@@ -136,6 +140,8 @@ class Doc:
             if i == 0: trp.append(OxmlElement("w:tblHeader"))
             for j, v in enumerate(row):
                 c = R.cells[j]; c.width = Cm(widths[j]); p = c.paragraphs[0]
+                rp = p._p.get_or_add_pPr(); m = OxmlElement("w:rPr"); z = OxmlElement("w:sz")   # empty cells keep the row height
+                z.set(qn("w:val"), str(int(2 * size))); m.append(z); rp.append(m)
                 self.runs(p, str(v), size, bold=(i == 0 or i - 1 in bold_rows) or None)
                 p.alignment = AL.LEFT if j < left else AL.CENTER
                 p.paragraph_format.space_after = Pt(1); p.paragraph_format.space_before = Pt(1)
@@ -247,7 +253,7 @@ def make_chart(w, h, kind, cats, series, ytitle, xtitle=None, title=None, ymin=N
         pl.gap_width, pl.overlap = 60, -8
         if labels:
             pl.has_data_labels = True; pl.data_labels.number_format, pl.data_labels.number_format_is_linked = fmt, False
-            pl.data_labels.font.size = PPt(8)
+            pl.data_labels.number_format = "0.000"; pl.data_labels.font.size = PPt(8)
             from pptx.enum.chart import XL_LABEL_POSITION as LP
             pl.data_labels.position = LP.OUTSIDE_END
     for i, (s, (n, v, c)) in enumerate(zip(pl.series, ser)):
@@ -261,7 +267,7 @@ def make_chart(w, h, kind, cats, series, ytitle, xtitle=None, title=None, ymin=N
                 from pptx.enum.dml import MSO_LINE
                 s.format.line.dash_style = MSO_LINE.DASH; s.marker.style = XL_MARKER_STYLE.NONE
             else:
-                s.marker.style, s.marker.size = marks[i % 4], 6
+                s.marker.style, s.marker.size = marks[i % 4], 6 if len(cats) <= 12 else 4
                 s.marker.format.fill.solid(); s.marker.format.fill.fore_color.rgb = PRGB.from_string(c)
                 s.marker.format.line.color.rgb = PRGB.from_string("FFFFFF")
         if errors and n in errors:
@@ -274,6 +280,8 @@ def make_chart(w, h, kind, cats, series, ytitle, xtitle=None, title=None, ymin=N
         e = OxmlElement("c:tickLblSkip"); e.set("val", str(label_every))
         ca._element.find(qn("c:noMultiLvlLbl")).addprevious(e)
     part = ch.part; xlsx = part.chart_workbook.xlsx_part.blob; root = copy.deepcopy(part._element)
+    root.find(qn("c:chart")).addnext(etree.fromstring(
+        f'<c:spPr {NS}><a:solidFill><a:srgbClr val="FFFFFF"/></a:solidFill><a:ln><a:noFill/></a:ln></c:spPr>'))
     ext = root.find(qn("c:externalData")); ext.set(qn("r:id"), "@@RID@@")
     for e in root.iter(qn("c:axId"), qn("c:crossAx")):
         e.set("val", e.get("val").lstrip("-"))

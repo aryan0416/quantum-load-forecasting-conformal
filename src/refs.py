@@ -7,7 +7,7 @@ REFS = {
 "curiel": "R. Curiël, A. M. M. Alsahag, and S. S. Mohammadi Ziabari, “Integrating climate and economic predictors in hybrid Prophet–(Q)LSTM models for sustainable national energy demand forecasting: Evidence from The Netherlands,” *Sustainability*, vol. 17, no. 19, Art. no. 8687, 2025, doi: 10.3390/su17198687.",
 "odo": f"M. Odo, P. Pathak, N. Innan, and M. Shafique, “Quantum reservoir computing for short-term power load forecasting in resource-constrained energy systems,” 2026, *arXiv:2606.12806*. [Online]. Available: https://arxiv.org/abs/2606.12806",
 "moola": "P. R. Moola, P. Nanjundiah, and M. Al Himali, “Hybrid quantum–classical models for day-ahead solar irradiance forecasting: A controlled benchmark across eight GCC and MENA sites,” *Technologies*, vol. 14, no. 12, Art. no. 877, 2026. [Online]. Available: https://www.mdpi.com/2227-7080/14/12/877",
-"fellner": "T. Fellner, D. Kreplin, S. Tovey, and C. Holm, “Quantum vs. classical: A comprehensive benchmark study for predicting time series with variational quantum machine learning,” *Mach. Learn.: Sci. Technol.*, 2026, doi: 10.1088/2632-2153/ae365f.",
+"fellner": "T. Fellner, D. Kreplin, S. Tovey, and C. Holm, “Quantum vs. classical: A comprehensive benchmark study for predicting time series with variational quantum machine learning,” *Mach. Learn.: Sci. Technol.*, vol. 7, no. 1, Art. no. 010501, 2026, doi: 10.1088/2632-2153/ae365f.",
 "bowles": "J. Bowles, S. Ahmed, and M. Schuld, “Better than classical? The subtle art of benchmarking quantum machine learning models,” 2024, *arXiv:2403.07059*. [Online]. Available: https://arxiv.org/abs/2403.07059",
 "lei": "J. Lei, M. G’Sell, A. Rinaldo, R. J. Tibshirani, and L. Wasserman, “Distribution-free predictive inference for regression,” *J. Amer. Stat. Assoc.*, vol. 113, no. 523, pp. 1094–1111, 2018, doi: 10.1080/01621459.2017.1307116.",
 "barber": "R. F. Barber, E. J. Candès, A. Ramdas, and R. J. Tibshirani, “Conformal prediction beyond exchangeability,” *Ann. Statist.*, vol. 51, no. 2, 2023, doi: 10.1214/23-AOS2276.",
@@ -19,8 +19,8 @@ REFS = {
 "afuan": "L. Afuan, A. Darmawan, R. D. A. Plawirakusumah, and P. S. Wijanarko, “Robust probabilistic load forecasting for multi-energy buildings using issue-aware and conformally calibrated gradient boosting,” *Eng. Technol. Appl. Sci. Res.*, vol. 16, no. 4, pp. 37889–37897, 2026. [Online]. Available: https://etasr.com/index.php/ETASR/article/download/19588/6951",
 "park": "S. Park and O. Simeone, “Quantum conformal prediction for reliable uncertainty quantification in quantum machine learning,” *IEEE Trans. Quantum Eng.*, vol. 5, 2024, doi: 10.1109/TQE.2023.3333224.",
 "spencer": "D. Spencer, S. Nicholls, and M. Caprio, “Adaptive conformal prediction for quantum machine learning,” *Trans. Mach. Learn. Res.*, 2026. [Online]. Available: https://openreview.net/forum?id=ShkPB9OeEW",
-"eia930": f"U.S. Energy Information Administration, “About the EIA-930 data.” [Online]. Available: https://www.eia.gov/electricity/930-content/about.html. {AC}",
-"pudl": f"Catalyst Cooperative, “Public Utility Data Liberation Project (PUDL),” release v2026.12.0, Registry of Open Data on AWS. [Online]. Available: https://registry.opendata.aws/catalyst-cooperative-pudl/. {AC}",
+"eia930": f"U.S. Energy Information Administration, “About the EIA-930 data.” {AC} [Online]. Available: https://www.eia.gov/electricity/930-content/about.html",
+"pudl": f"Catalyst Cooperative, “Public Utility Data Liberation Project (PUDL),” release v2026.12.0, Registry of Open Data on AWS. {AC} [Online]. Available: https://registry.opendata.aws/catalyst-cooperative-pudl/",
 "perez": "A. Pérez-Salinas, A. Cervera-Lierta, E. Gil-Fuster, and J. I. Latorre, “Data re-uploading for a universal quantum classifier,” *Quantum*, vol. 4, Art. no. 226, 2020, doi: 10.22331/q-2020-02-06-226.",
 "schuld": "M. Schuld, R. Sweke, and J. J. Meyer, “Effect of data encoding on the expressive power of variational quantum-machine-learning models,” *Phys. Rev. A*, vol. 103, Art. no. 032430, 2021, doi: 10.1103/PhysRevA.103.032430.",
 "pennylane": "V. Bergholm *et al.*, “PennyLane: Automatic differentiation of hybrid quantum-classical computations,” 2018, *arXiv:1811.04968*. [Online]. Available: https://arxiv.org/abs/1811.04968",
@@ -36,7 +36,7 @@ REFS = {
 "diebold": "F. X. Diebold, “Comparing predictive accuracy, twenty years later: A personal perspective on the use and abuse of Diebold–Mariano tests,” *J. Bus. Econ. Stat.*, vol. 33, no. 1, 2015, doi: 10.1080/07350015.2014.983236.",
 "newey": "W. K. Newey and K. D. West, “A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix,” *Econometrica*, vol. 55, no. 3, pp. 703–708, 1987. [Online]. Available: https://ideas.repec.org/p/nbr/nberte/0055.html",
 "holm": "S. Holm, “A simple sequentially rejective multiple test procedure,” *Scand. J. Statist.*, vol. 6, no. 2, pp. 65–70, 1979. [Online]. Available: https://bibbase.org/network/publication/holm-asimplesequentiallyrejectivemultipletestprocedure-1979",
-"ercot": f"U.S. Energy Information Administration, “Weekly average load in ERCOT continues near record high,” *Today in Energy*, Sep. 3, 2026. [Online]. Available: https://www.eia.gov/todayinenergy/detail.php?id=68084. {AC}",
+"ercot": f"U.S. Energy Information Administration, “Weekly average load in ERCOT continues near record high,” *Today in Energy*, Sep. 3, 2026. {AC} [Online]. Available: https://www.eia.gov/todayinenergy/detail.php?id=68084",
 }
 
 

@@ -1,0 +1,9 @@
+Model,Weights,"Setting, ISNE","Setting, ERCOT",Time ISNE (s),Time ERCOT (s)
+Seasonal naive,0,none,none,–,–
+Ridge,24,penalty 285,penalty 3.51,<0.1,<0.1
+Gradient boosting,trees,"15 leaves, rate 0.1","15 leaves, rate 0.03",0.4 ± 0.1,0.7 ± 0.3
+LSTM,"1,256","16 units, rate 0.003, batch 128","16 units, rate 0.01, batch 128",49.1 ± 29.2,41.6 ± 21.4
+Matched MLP,126,"rate 0.03, batch 512","rate 0.003, batch 128",0.4 ± 0.1,1.4 ± 0.4
+Hybrid (L = 2),125,"rate 0.01, batch 128","rate 0.003, batch 128",46.0 ± 11.7,60.2 ± 17.1
+Classical swap,125,"rate 0.003, batch 128","rate 0.01, batch 128",2.6 ± 0.9,2.1 ± 0.8
+No circuit,101,"rate 0.01, batch 128","rate 0.003, batch 128",1.6 ± 0.6,2.0 ± 0.2
