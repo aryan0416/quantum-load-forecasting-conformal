@@ -29,7 +29,9 @@ def pct(x, n=1): return f"{100 * x:.{n}f}"
 
 def load():
     R = {n: pd.read_csv(RES / f"{n}.csv") for n in ("data_summary", "tuning", "runs", "point_metrics", "interval_metrics", "coverage_by_month",
-                                                     "coverage_by_hour", "hourwise", "hourwise_by_hour", "aci_gamma", "significance", "noise", "shift")}
+                                                     "coverage_by_hour", "hourwise", "hourwise_by_hour", "aci_gamma", "significance", "noise", "shift",
+                                                     "aci_delay", "sim_cost", "tuning_sensitivity", "tuning_retrained")}
+    R["aci_episodes"] = pd.read_csv(RES / "aci_episodes.csv", parse_dates=["start_utc"])
     R["noise"]["shots"] = ["inf" if x == np.inf else str(int(x)) for x in R["noise"].shots]
     return R
 
@@ -151,10 +153,15 @@ def charts(R):
     return c
 
 
+AUTHORS = json.loads((OUT / "authors.json").read_text())
+# Contact addresses are kept out of version control; the build works without them.
+EMAILS = json.loads((OUT / "emails.json").read_text()) if (OUT / "emails.json").exists() else {}
+
+
 def main():
     for p in (FIG, OUT, RES / "tables"): p.mkdir(exist_ok=True)
     R = load(); tb = tables(R); ch = charts(R); X = T.build(R)
-    C = refs.Cites(); d = L.Doc(F.TITLE, "Aryan Dahiya"); d.d.core_properties.keywords = "; ".join(X["keywords"])
+    C = refs.Cites(); d = L.Doc(F.TITLE, "; ".join(a["name"] for a in AUTHORS)); d.d.core_properties.keywords = "; ".join(X["keywords"])
     d.load_math([f"${v}$" for k, v in vars(F).items() if k.startswith("EQ_")])
     base = d.math
     def allstr(o):
@@ -168,8 +175,9 @@ def main():
     P = lambda t, **k: d.p(C.sub(t), **k)
     cap = lambda t, table=False: d.caption(C.sub(t), table)
     d.d.add_paragraph(F.TITLE, style="Title")
-    d.p("Aryan Dahiya", align=L.AL.CENTER, after=0); d.p("Chandigarh University, India", align=L.AL.CENTER, after=2)
-    d.p("[Co-author names and affiliations to be added]", align=L.AL.CENTER, after=10)
+    for i, a in enumerate(AUTHORS):
+        d.p(a["name"], align=L.AL.CENTER, after=0); d.p(a["affiliation"], align=L.AL.CENTER, after=0)
+        d.p(EMAILS.get(a["name"], ""), align=L.AL.CENTER, after=10 if i == len(AUTHORS) - 1 else 4)
     d.h("Abstract"); P(X["abstract"])
     d.h("Keywords"); P("; ".join(X["keywords"]))
     d.h("1. Introduction")
@@ -192,7 +200,7 @@ def main():
     P(F.METHOD_Q[0], after=2); d.eq(F.EQ_MODEL, 2); P(F.METHOD_Q[1])
     d.drawing(*G.circuit(), "Four qubit circuit with encoding rotations, trainable rotations and a ring of CNOT gates between a linear encoder and decoder")
     cap("Figure 2. Hybrid model. Each layer re-uploads the four angles, applies trainable rotations and entangles the qubits in a ring.")
-    P(F.METHOD_Q[2], after=2); d.eq(F.EQ_NOISE, 3); P(F.METHOD_Q[3])
+    P(F.METHOD_Q[2], after=2); d.eq(F.EQ_NOISE, 3); P(F.METHOD_Q[3]); P(X["simcost"])
     d.h("4.3 Classical comparators and ablations", 2); P(F.METHOD_C[0])
     cap("Table 2. Models, selected settings and training time (mean ± standard deviation over five seeds)", True)
     d.table(*tb["models"], [3.6, 2.1, 3.5, 3.5, 2.2, 2.4], size=9, left=1, note=X["n_models"])
@@ -203,10 +211,11 @@ def main():
     for t in F.DATA: P(t)
     cap("Table 3. Chronological blocks and scored hours", True); d.table(*tb["data"], [2.2, 3.6, 2, 3.4, 2.1, 3.4], left=2, note=X["n_data"])
     d.h("5.2 Tuning, training and stress tests", 2)
-    for t in F.SETUP: P(t)
+    P(F.SETUP[0]); P(X["tunecheck"])
+    for t in F.SETUP[1:]: P(t)
     d.h("6. Results"); d.h("6.1 Point accuracy (RQ1)", 2)
     for t in X["r1"]: P(t)
-    d.chart(ch["mase"], 8.0); cap(X["f3"])
+    d.chart(ch["mase"], 6.4); cap(X["f3"])
     cap("Table 4. Test-year point accuracy (mean ± standard deviation over five seeds)", True)
     d.table(*tb["point"], [1.6, 4, 2.3, 2.3, 2.8, 2.2, 1.9], left=2, size=9, rules=(7,), bold_rows=(5, 12), note=X["n_point"])
     d.h("6.2 Ablations (RQ1)", 2)
@@ -218,10 +227,9 @@ def main():
     for lv, n in ((90, 6), (95, 7)):
         cap(f"Table {n}. Intervals at the {lv}% level over the test year (means over seeds)", True)
         d.table(*tb[f"int{lv}"], [1.7, 3.9, 2.0, 1.6, 1.7, 2.0, 1.6, 1.7], left=2, size=9, rules=(6,), bold_rows=(5, 11), note=X[f"n_int{lv}"])
-    for t in X["r3"][2:5]: P(t)
-    d.chart(ch["month"], 7.2); cap(X["f4"])
-    for t in X["r3"][5:]: P(t)
-    d.chart(ch["hour"], 7.2); cap(X["f5h"])
+    P(X["r3"][2]); d.chart(ch["month"], 7.2); cap(X["f4"])
+    for t in X["r3"][3:-1]: P(t)
+    d.chart(ch["hour"], 7.2); cap(X["f5h"]); P(X["r3"][-1])
     d.h("6.4 Simulated quantum noise (RQ3)", 2)
     for t in X["r4"]: P(t)
     d.chart(ch["noise"], 8.0); cap(X["f5"])

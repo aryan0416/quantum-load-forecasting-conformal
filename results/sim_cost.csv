@@ -1,0 +1,7 @@
+qubits,simulator,batch,ms_per_1000,state_entries
+4,state vector,2048,11.31473779303338,16
+4,"density matrix, p=0",2048,189.07774316401228,256
+4,"density matrix, p=0.01",2048,713.9119174803809,256
+6,state vector,256,60.090105468368904,64
+6,"density matrix, p=0",256,3071.037667968568,4096
+6,"density matrix, p=0.01",256,15250.576558593742,4096

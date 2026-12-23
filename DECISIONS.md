@@ -16,4 +16,6 @@
 | 12 | Work is on branch `chapter-draft`, pushed after each step. | Leaves merging to the author. |
 | 13 | Two checks were added after the test results were known: the ACI step-size table and hour-of-day calibration. Both are labelled as such in the chapter. | They answer obvious reader questions but are exploratory. |
 | 14 | Parameter p enters after training only. | Represents a model trained in simulation and deployed on a noisy device. |
-| 15 | 35 sources are cited and 11 more are logged in `literature.csv` with the reason for leaving them out. | Keeps the list within the planned 25-35. |
+| 15 | 35 sources are cited and 12 more are logged in `literature.csv` with the reason for leaving them out. | Keeps the list within the planned 25-35. |
+| 16 | After an external reading of the draft: 96 extra tuning fits (seeds 101, 102) and 20 retrained models, a feedback-delay check for ACI, and a timing of density-matrix simulation. Reported as added later; main tables unchanged. | They test how far one tuning seed and the 24 h delay explain the results. |
+| 17 | Romano et al. (conformalized quantile regression) replaces Kath and Ziel in the reference list. | Keeps the list at 35. |

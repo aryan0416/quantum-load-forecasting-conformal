@@ -9,4 +9,8 @@ python src/train.py final
 python src/train.py noise
 python src/evaluate.py
 python src/shift.py
+python src/tuning_seeds.py
+python src/diagnostics.py truncation
+python src/diagnostics.py cost
+python src/diagnostics.py tuning
 python src/chapter.py

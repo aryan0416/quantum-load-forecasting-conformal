@@ -2,7 +2,7 @@
 
 Code, data and chapter for "How Reliable Are Quantum-Enhanced Load Forecasts? Conformal Prediction Intervals for Hybrid Quantum-Classical Models in Smart Energy Networks".
 
-Author: Aryan Dahiya, Chandigarh University, India
+Authors: Aryan Dahiya and Raghav Mehra, Apex Institute of Technology, Chandigarh University, Mohali, India
 
 ## Reproduce
 
