@@ -74,12 +74,13 @@ def tuning():
                          loss_of_used_vs_best_pct=100 * (avg[picks[100]] / avg.min() - 1),
                          spread_seeds_pct=100 * (g.groupby("cfg").val_mse.std() / avg).mean(),
                          spread_cfg_pct=100 * avg.std() / avg.mean()))
-        jobs += [(r, m, json.loads(avg.idxmin()), s, m, {}) for s in T.SEEDS]
+        # the "alt_" tag keeps the saved weights of the main models untouched
+        jobs += [(r, m, json.loads(avg.idxmin()), s, "alt_" + m, {}) for s in T.SEEDS]
     pd.DataFrame(info).to_csv(T.RES / "tuning_sensitivity.csv", index=False)
     rows = []
     for r in T.pool_run(jobs):
         d = T.load(r["region"])[0]; te = d["masks"]["test"][r["out"]]
-        rows.append(dict(region=r["region"], model=r["model"], seed=r["seed"], cfg=r["cfg"],
+        rows.append(dict(region=r["region"], model=r["model"].removeprefix("alt_"), seed=r["seed"], cfg=r["cfg"],
                          test_mae=np.abs(r["pred"] - d["y"][r["out"]])[te].mean()))
     pd.DataFrame(rows).sort_values(["region", "model", "seed"]).to_csv(T.RES / "tuning_retrained.csv", index=False)
 
