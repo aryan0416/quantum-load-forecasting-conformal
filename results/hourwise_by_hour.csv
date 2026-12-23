@@ -1,0 +1,2113 @@
+region,model,seed,scheme,hour,coverage
+ISNE,snaive,0,one width,0,0.9561643835616438
+ISNE,snaive,0,one width,1,0.9644808743169399
+ISNE,snaive,0,one width,2,0.9642857142857143
+ISNE,snaive,0,one width,3,0.9698630136986301
+ISNE,snaive,0,one width,4,0.9726027397260274
+ISNE,snaive,0,one width,5,0.9671232876712329
+ISNE,snaive,0,one width,6,0.9616438356164384
+ISNE,snaive,0,one width,7,0.9534246575342465
+ISNE,snaive,0,one width,8,0.9397260273972603
+ISNE,snaive,0,one width,9,0.9068493150684932
+ISNE,snaive,0,one width,10,0.852054794520548
+ISNE,snaive,0,one width,11,0.821917808219178
+ISNE,snaive,0,one width,12,0.821917808219178
+ISNE,snaive,0,one width,13,0.8296703296703297
+ISNE,snaive,0,one width,14,0.8410958904109589
+ISNE,snaive,0,one width,15,0.8653846153846154
+ISNE,snaive,0,one width,16,0.8708791208791209
+ISNE,snaive,0,one width,17,0.8904109589041096
+ISNE,snaive,0,one width,18,0.9041095890410958
+ISNE,snaive,0,one width,19,0.9095890410958904
+ISNE,snaive,0,one width,20,0.915068493150685
+ISNE,snaive,0,one width,21,0.9260273972602739
+ISNE,snaive,0,one width,22,0.9315068493150684
+ISNE,snaive,0,one width,23,0.9424657534246575
+ISNE,snaive,0,width per hour,0,0.9178082191780822
+ISNE,snaive,0,width per hour,1,0.8879781420765027
+ISNE,snaive,0,width per hour,2,0.8983516483516484
+ISNE,snaive,0,width per hour,3,0.8876712328767123
+ISNE,snaive,0,width per hour,4,0.915068493150685
+ISNE,snaive,0,width per hour,5,0.9041095890410958
+ISNE,snaive,0,width per hour,6,0.9068493150684932
+ISNE,snaive,0,width per hour,7,0.9013698630136986
+ISNE,snaive,0,width per hour,8,0.9315068493150684
+ISNE,snaive,0,width per hour,9,0.915068493150685
+ISNE,snaive,0,width per hour,10,0.8986301369863013
+ISNE,snaive,0,width per hour,11,0.8904109589041096
+ISNE,snaive,0,width per hour,12,0.9013698630136986
+ISNE,snaive,0,width per hour,13,0.8983516483516484
+ISNE,snaive,0,width per hour,14,0.9013698630136986
+ISNE,snaive,0,width per hour,15,0.9065934065934066
+ISNE,snaive,0,width per hour,16,0.9230769230769231
+ISNE,snaive,0,width per hour,17,0.9178082191780822
+ISNE,snaive,0,width per hour,18,0.9178082191780822
+ISNE,snaive,0,width per hour,19,0.9123287671232877
+ISNE,snaive,0,width per hour,20,0.9123287671232877
+ISNE,snaive,0,width per hour,21,0.9123287671232877
+ISNE,snaive,0,width per hour,22,0.9095890410958904
+ISNE,snaive,0,width per hour,23,0.8986301369863013
+ISNE,gbm,0,one width,0,0.9643835616438357
+ISNE,gbm,0,one width,1,0.9699453551912568
+ISNE,gbm,0,one width,2,0.9697802197802198
+ISNE,gbm,0,one width,3,0.9671232876712329
+ISNE,gbm,0,one width,4,0.9643835616438357
+ISNE,gbm,0,one width,5,0.9671232876712329
+ISNE,gbm,0,one width,6,0.947945205479452
+ISNE,gbm,0,one width,7,0.9232876712328767
+ISNE,gbm,0,one width,8,0.915068493150685
+ISNE,gbm,0,one width,9,0.8767123287671232
+ISNE,gbm,0,one width,10,0.8164383561643835
+ISNE,gbm,0,one width,11,0.7863013698630137
+ISNE,gbm,0,one width,12,0.7643835616438356
+ISNE,gbm,0,one width,13,0.7582417582417582
+ISNE,gbm,0,one width,14,0.7780821917808219
+ISNE,gbm,0,one width,15,0.7802197802197802
+ISNE,gbm,0,one width,16,0.8516483516483516
+ISNE,gbm,0,one width,17,0.9013698630136986
+ISNE,gbm,0,one width,18,0.9260273972602739
+ISNE,gbm,0,one width,19,0.9452054794520548
+ISNE,gbm,0,one width,20,0.947945205479452
+ISNE,gbm,0,one width,21,0.9616438356164384
+ISNE,gbm,0,one width,22,0.9671232876712329
+ISNE,gbm,0,one width,23,0.9561643835616438
+ISNE,gbm,0,width per hour,0,0.8876712328767123
+ISNE,gbm,0,width per hour,1,0.8879781420765027
+ISNE,gbm,0,width per hour,2,0.8846153846153846
+ISNE,gbm,0,width per hour,3,0.873972602739726
+ISNE,gbm,0,width per hour,4,0.8849315068493151
+ISNE,gbm,0,width per hour,5,0.8876712328767123
+ISNE,gbm,0,width per hour,6,0.863013698630137
+ISNE,gbm,0,width per hour,7,0.8684931506849315
+ISNE,gbm,0,width per hour,8,0.915068493150685
+ISNE,gbm,0,width per hour,9,0.9232876712328767
+ISNE,gbm,0,width per hour,10,0.9178082191780822
+ISNE,gbm,0,width per hour,11,0.9095890410958904
+ISNE,gbm,0,width per hour,12,0.915068493150685
+ISNE,gbm,0,width per hour,13,0.9120879120879121
+ISNE,gbm,0,width per hour,14,0.9013698630136986
+ISNE,gbm,0,width per hour,15,0.9065934065934066
+ISNE,gbm,0,width per hour,16,0.9175824175824175
+ISNE,gbm,0,width per hour,17,0.9095890410958904
+ISNE,gbm,0,width per hour,18,0.9205479452054794
+ISNE,gbm,0,width per hour,19,0.9041095890410958
+ISNE,gbm,0,width per hour,20,0.9068493150684932
+ISNE,gbm,0,width per hour,21,0.9095890410958904
+ISNE,gbm,0,width per hour,22,0.8849315068493151
+ISNE,gbm,0,width per hour,23,0.8958904109589041
+ISNE,gbm,1,one width,0,0.9616438356164384
+ISNE,gbm,1,one width,1,0.9754098360655737
+ISNE,gbm,1,one width,2,0.967032967032967
+ISNE,gbm,1,one width,3,0.9698630136986301
+ISNE,gbm,1,one width,4,0.9726027397260274
+ISNE,gbm,1,one width,5,0.9643835616438357
+ISNE,gbm,1,one width,6,0.9452054794520548
+ISNE,gbm,1,one width,7,0.9232876712328767
+ISNE,gbm,1,one width,8,0.9205479452054794
+ISNE,gbm,1,one width,9,0.8657534246575342
+ISNE,gbm,1,one width,10,0.8136986301369863
+ISNE,gbm,1,one width,11,0.7917808219178082
+ISNE,gbm,1,one width,12,0.7643835616438356
+ISNE,gbm,1,one width,13,0.75
+ISNE,gbm,1,one width,14,0.7698630136986301
+ISNE,gbm,1,one width,15,0.8021978021978022
+ISNE,gbm,1,one width,16,0.8571428571428571
+ISNE,gbm,1,one width,17,0.9013698630136986
+ISNE,gbm,1,one width,18,0.9342465753424658
+ISNE,gbm,1,one width,19,0.9397260273972603
+ISNE,gbm,1,one width,20,0.9506849315068493
+ISNE,gbm,1,one width,21,0.958904109589041
+ISNE,gbm,1,one width,22,0.9643835616438357
+ISNE,gbm,1,one width,23,0.958904109589041
+ISNE,gbm,1,width per hour,0,0.8767123287671232
+ISNE,gbm,1,width per hour,1,0.8715846994535519
+ISNE,gbm,1,width per hour,2,0.8763736263736264
+ISNE,gbm,1,width per hour,3,0.852054794520548
+ISNE,gbm,1,width per hour,4,0.873972602739726
+ISNE,gbm,1,width per hour,5,0.8767123287671232
+ISNE,gbm,1,width per hour,6,0.8657534246575342
+ISNE,gbm,1,width per hour,7,0.8684931506849315
+ISNE,gbm,1,width per hour,8,0.9041095890410958
+ISNE,gbm,1,width per hour,9,0.9178082191780822
+ISNE,gbm,1,width per hour,10,0.9095890410958904
+ISNE,gbm,1,width per hour,11,0.9013698630136986
+ISNE,gbm,1,width per hour,12,0.9041095890410958
+ISNE,gbm,1,width per hour,13,0.9010989010989011
+ISNE,gbm,1,width per hour,14,0.8958904109589041
+ISNE,gbm,1,width per hour,15,0.9148351648351648
+ISNE,gbm,1,width per hour,16,0.9230769230769231
+ISNE,gbm,1,width per hour,17,0.9260273972602739
+ISNE,gbm,1,width per hour,18,0.9123287671232877
+ISNE,gbm,1,width per hour,19,0.9095890410958904
+ISNE,gbm,1,width per hour,20,0.9123287671232877
+ISNE,gbm,1,width per hour,21,0.8986301369863013
+ISNE,gbm,1,width per hour,22,0.8904109589041096
+ISNE,gbm,1,width per hour,23,0.8986301369863013
+ISNE,gbm,2,one width,0,0.9726027397260274
+ISNE,gbm,2,one width,1,0.9754098360655737
+ISNE,gbm,2,one width,2,0.9697802197802198
+ISNE,gbm,2,one width,3,0.9753424657534246
+ISNE,gbm,2,one width,4,0.9726027397260274
+ISNE,gbm,2,one width,5,0.9698630136986301
+ISNE,gbm,2,one width,6,0.9534246575342465
+ISNE,gbm,2,one width,7,0.9287671232876712
+ISNE,gbm,2,one width,8,0.9232876712328767
+ISNE,gbm,2,one width,9,0.873972602739726
+ISNE,gbm,2,one width,10,0.8246575342465754
+ISNE,gbm,2,one width,11,0.7945205479452054
+ISNE,gbm,2,one width,12,0.7643835616438356
+ISNE,gbm,2,one width,13,0.7692307692307693
+ISNE,gbm,2,one width,14,0.7780821917808219
+ISNE,gbm,2,one width,15,0.7994505494505495
+ISNE,gbm,2,one width,16,0.8681318681318682
+ISNE,gbm,2,one width,17,0.9178082191780822
+ISNE,gbm,2,one width,18,0.9315068493150684
+ISNE,gbm,2,one width,19,0.9506849315068493
+ISNE,gbm,2,one width,20,0.9534246575342465
+ISNE,gbm,2,one width,21,0.9616438356164384
+ISNE,gbm,2,one width,22,0.9671232876712329
+ISNE,gbm,2,one width,23,0.9643835616438357
+ISNE,gbm,2,width per hour,0,0.8931506849315068
+ISNE,gbm,2,width per hour,1,0.8879781420765027
+ISNE,gbm,2,width per hour,2,0.8846153846153846
+ISNE,gbm,2,width per hour,3,0.852054794520548
+ISNE,gbm,2,width per hour,4,0.8684931506849315
+ISNE,gbm,2,width per hour,5,0.8794520547945206
+ISNE,gbm,2,width per hour,6,0.8794520547945206
+ISNE,gbm,2,width per hour,7,0.8821917808219178
+ISNE,gbm,2,width per hour,8,0.9178082191780822
+ISNE,gbm,2,width per hour,9,0.9178082191780822
+ISNE,gbm,2,width per hour,10,0.9178082191780822
+ISNE,gbm,2,width per hour,11,0.9095890410958904
+ISNE,gbm,2,width per hour,12,0.9013698630136986
+ISNE,gbm,2,width per hour,13,0.9010989010989011
+ISNE,gbm,2,width per hour,14,0.9095890410958904
+ISNE,gbm,2,width per hour,15,0.9120879120879121
+ISNE,gbm,2,width per hour,16,0.9230769230769231
+ISNE,gbm,2,width per hour,17,0.9232876712328767
+ISNE,gbm,2,width per hour,18,0.9232876712328767
+ISNE,gbm,2,width per hour,19,0.9205479452054794
+ISNE,gbm,2,width per hour,20,0.9068493150684932
+ISNE,gbm,2,width per hour,21,0.8986301369863013
+ISNE,gbm,2,width per hour,22,0.8986301369863013
+ISNE,gbm,2,width per hour,23,0.9041095890410958
+ISNE,gbm,3,one width,0,0.9643835616438357
+ISNE,gbm,3,one width,1,0.9726775956284153
+ISNE,gbm,3,one width,2,0.967032967032967
+ISNE,gbm,3,one width,3,0.9671232876712329
+ISNE,gbm,3,one width,4,0.9726027397260274
+ISNE,gbm,3,one width,5,0.9643835616438357
+ISNE,gbm,3,one width,6,0.936986301369863
+ISNE,gbm,3,one width,7,0.9342465753424658
+ISNE,gbm,3,one width,8,0.915068493150685
+ISNE,gbm,3,one width,9,0.873972602739726
+ISNE,gbm,3,one width,10,0.821917808219178
+ISNE,gbm,3,one width,11,0.7890410958904109
+ISNE,gbm,3,one width,12,0.7561643835616438
+ISNE,gbm,3,one width,13,0.7774725274725275
+ISNE,gbm,3,one width,14,0.7780821917808219
+ISNE,gbm,3,one width,15,0.7994505494505495
+ISNE,gbm,3,one width,16,0.8626373626373627
+ISNE,gbm,3,one width,17,0.9068493150684932
+ISNE,gbm,3,one width,18,0.9315068493150684
+ISNE,gbm,3,one width,19,0.947945205479452
+ISNE,gbm,3,one width,20,0.9506849315068493
+ISNE,gbm,3,one width,21,0.958904109589041
+ISNE,gbm,3,one width,22,0.9726027397260274
+ISNE,gbm,3,one width,23,0.9643835616438357
+ISNE,gbm,3,width per hour,0,0.8821917808219178
+ISNE,gbm,3,width per hour,1,0.8743169398907104
+ISNE,gbm,3,width per hour,2,0.8763736263736264
+ISNE,gbm,3,width per hour,3,0.852054794520548
+ISNE,gbm,3,width per hour,4,0.8657534246575342
+ISNE,gbm,3,width per hour,5,0.8904109589041096
+ISNE,gbm,3,width per hour,6,0.8657534246575342
+ISNE,gbm,3,width per hour,7,0.8712328767123287
+ISNE,gbm,3,width per hour,8,0.8986301369863013
+ISNE,gbm,3,width per hour,9,0.915068493150685
+ISNE,gbm,3,width per hour,10,0.9095890410958904
+ISNE,gbm,3,width per hour,11,0.9095890410958904
+ISNE,gbm,3,width per hour,12,0.9123287671232877
+ISNE,gbm,3,width per hour,13,0.8983516483516484
+ISNE,gbm,3,width per hour,14,0.9068493150684932
+ISNE,gbm,3,width per hour,15,0.9285714285714286
+ISNE,gbm,3,width per hour,16,0.9230769230769231
+ISNE,gbm,3,width per hour,17,0.9287671232876712
+ISNE,gbm,3,width per hour,18,0.9205479452054794
+ISNE,gbm,3,width per hour,19,0.915068493150685
+ISNE,gbm,3,width per hour,20,0.9315068493150684
+ISNE,gbm,3,width per hour,21,0.9232876712328767
+ISNE,gbm,3,width per hour,22,0.8876712328767123
+ISNE,gbm,3,width per hour,23,0.915068493150685
+ISNE,gbm,4,one width,0,0.9698630136986301
+ISNE,gbm,4,one width,1,0.9754098360655737
+ISNE,gbm,4,one width,2,0.9752747252747253
+ISNE,gbm,4,one width,3,0.9671232876712329
+ISNE,gbm,4,one width,4,0.9753424657534246
+ISNE,gbm,4,one width,5,0.9643835616438357
+ISNE,gbm,4,one width,6,0.947945205479452
+ISNE,gbm,4,one width,7,0.9287671232876712
+ISNE,gbm,4,one width,8,0.9178082191780822
+ISNE,gbm,4,one width,9,0.8712328767123287
+ISNE,gbm,4,one width,10,0.8301369863013699
+ISNE,gbm,4,one width,11,0.7890410958904109
+ISNE,gbm,4,one width,12,0.7671232876712328
+ISNE,gbm,4,one width,13,0.7637362637362637
+ISNE,gbm,4,one width,14,0.7726027397260274
+ISNE,gbm,4,one width,15,0.7912087912087912
+ISNE,gbm,4,one width,16,0.8626373626373627
+ISNE,gbm,4,one width,17,0.9041095890410958
+ISNE,gbm,4,one width,18,0.9342465753424658
+ISNE,gbm,4,one width,19,0.9452054794520548
+ISNE,gbm,4,one width,20,0.9506849315068493
+ISNE,gbm,4,one width,21,0.9616438356164384
+ISNE,gbm,4,one width,22,0.9616438356164384
+ISNE,gbm,4,one width,23,0.9643835616438357
+ISNE,gbm,4,width per hour,0,0.8904109589041096
+ISNE,gbm,4,width per hour,1,0.8770491803278688
+ISNE,gbm,4,width per hour,2,0.8736263736263736
+ISNE,gbm,4,width per hour,3,0.8712328767123287
+ISNE,gbm,4,width per hour,4,0.8794520547945206
+ISNE,gbm,4,width per hour,5,0.8958904109589041
+ISNE,gbm,4,width per hour,6,0.8712328767123287
+ISNE,gbm,4,width per hour,7,0.8684931506849315
+ISNE,gbm,4,width per hour,8,0.9013698630136986
+ISNE,gbm,4,width per hour,9,0.9232876712328767
+ISNE,gbm,4,width per hour,10,0.9178082191780822
+ISNE,gbm,4,width per hour,11,0.9068493150684932
+ISNE,gbm,4,width per hour,12,0.8986301369863013
+ISNE,gbm,4,width per hour,13,0.8983516483516484
+ISNE,gbm,4,width per hour,14,0.915068493150685
+ISNE,gbm,4,width per hour,15,0.9065934065934066
+ISNE,gbm,4,width per hour,16,0.9203296703296703
+ISNE,gbm,4,width per hour,17,0.9178082191780822
+ISNE,gbm,4,width per hour,18,0.9232876712328767
+ISNE,gbm,4,width per hour,19,0.9123287671232877
+ISNE,gbm,4,width per hour,20,0.915068493150685
+ISNE,gbm,4,width per hour,21,0.9232876712328767
+ISNE,gbm,4,width per hour,22,0.9013698630136986
+ISNE,gbm,4,width per hour,23,0.9095890410958904
+ISNE,hybrid,0,one width,0,0.9726027397260274
+ISNE,hybrid,0,one width,1,0.9726775956284153
+ISNE,hybrid,0,one width,2,0.9615384615384616
+ISNE,hybrid,0,one width,3,0.9671232876712329
+ISNE,hybrid,0,one width,4,0.9671232876712329
+ISNE,hybrid,0,one width,5,0.9561643835616438
+ISNE,hybrid,0,one width,6,0.9506849315068493
+ISNE,hybrid,0,one width,7,0.947945205479452
+ISNE,hybrid,0,one width,8,0.9315068493150684
+ISNE,hybrid,0,one width,9,0.8575342465753425
+ISNE,hybrid,0,one width,10,0.8082191780821918
+ISNE,hybrid,0,one width,11,0.7945205479452054
+ISNE,hybrid,0,one width,12,0.7589041095890411
+ISNE,hybrid,0,one width,13,0.7637362637362637
+ISNE,hybrid,0,one width,14,0.7917808219178082
+ISNE,hybrid,0,one width,15,0.8131868131868132
+ISNE,hybrid,0,one width,16,0.8708791208791209
+ISNE,hybrid,0,one width,17,0.9178082191780822
+ISNE,hybrid,0,one width,18,0.9342465753424658
+ISNE,hybrid,0,one width,19,0.936986301369863
+ISNE,hybrid,0,one width,20,0.9506849315068493
+ISNE,hybrid,0,one width,21,0.958904109589041
+ISNE,hybrid,0,one width,22,0.9643835616438357
+ISNE,hybrid,0,one width,23,0.9561643835616438
+ISNE,hybrid,0,width per hour,0,0.8986301369863013
+ISNE,hybrid,0,width per hour,1,0.8989071038251366
+ISNE,hybrid,0,width per hour,2,0.8818681318681318
+ISNE,hybrid,0,width per hour,3,0.8767123287671232
+ISNE,hybrid,0,width per hour,4,0.8684931506849315
+ISNE,hybrid,0,width per hour,5,0.8931506849315068
+ISNE,hybrid,0,width per hour,6,0.8712328767123287
+ISNE,hybrid,0,width per hour,7,0.8712328767123287
+ISNE,hybrid,0,width per hour,8,0.915068493150685
+ISNE,hybrid,0,width per hour,9,0.9068493150684932
+ISNE,hybrid,0,width per hour,10,0.9123287671232877
+ISNE,hybrid,0,width per hour,11,0.9178082191780822
+ISNE,hybrid,0,width per hour,12,0.8876712328767123
+ISNE,hybrid,0,width per hour,13,0.8708791208791209
+ISNE,hybrid,0,width per hour,14,0.8657534246575342
+ISNE,hybrid,0,width per hour,15,0.8873626373626373
+ISNE,hybrid,0,width per hour,16,0.9175824175824175
+ISNE,hybrid,0,width per hour,17,0.9342465753424658
+ISNE,hybrid,0,width per hour,18,0.9424657534246575
+ISNE,hybrid,0,width per hour,19,0.936986301369863
+ISNE,hybrid,0,width per hour,20,0.936986301369863
+ISNE,hybrid,0,width per hour,21,0.915068493150685
+ISNE,hybrid,0,width per hour,22,0.9123287671232877
+ISNE,hybrid,0,width per hour,23,0.915068493150685
+ISNE,hybrid,1,one width,0,0.9698630136986301
+ISNE,hybrid,1,one width,1,0.9672131147540983
+ISNE,hybrid,1,one width,2,0.967032967032967
+ISNE,hybrid,1,one width,3,0.9671232876712329
+ISNE,hybrid,1,one width,4,0.9643835616438357
+ISNE,hybrid,1,one width,5,0.9506849315068493
+ISNE,hybrid,1,one width,6,0.947945205479452
+ISNE,hybrid,1,one width,7,0.9424657534246575
+ISNE,hybrid,1,one width,8,0.9232876712328767
+ISNE,hybrid,1,one width,9,0.863013698630137
+ISNE,hybrid,1,one width,10,0.8082191780821918
+ISNE,hybrid,1,one width,11,0.7835616438356164
+ISNE,hybrid,1,one width,12,0.7671232876712328
+ISNE,hybrid,1,one width,13,0.7884615384615384
+ISNE,hybrid,1,one width,14,0.7890410958904109
+ISNE,hybrid,1,one width,15,0.8296703296703297
+ISNE,hybrid,1,one width,16,0.8873626373626373
+ISNE,hybrid,1,one width,17,0.9260273972602739
+ISNE,hybrid,1,one width,18,0.9452054794520548
+ISNE,hybrid,1,one width,19,0.947945205479452
+ISNE,hybrid,1,one width,20,0.9561643835616438
+ISNE,hybrid,1,one width,21,0.9616438356164384
+ISNE,hybrid,1,one width,22,0.9698630136986301
+ISNE,hybrid,1,one width,23,0.9643835616438357
+ISNE,hybrid,1,width per hour,0,0.8767123287671232
+ISNE,hybrid,1,width per hour,1,0.8907103825136612
+ISNE,hybrid,1,width per hour,2,0.9175824175824175
+ISNE,hybrid,1,width per hour,3,0.8876712328767123
+ISNE,hybrid,1,width per hour,4,0.8904109589041096
+ISNE,hybrid,1,width per hour,5,0.8986301369863013
+ISNE,hybrid,1,width per hour,6,0.8904109589041096
+ISNE,hybrid,1,width per hour,7,0.8849315068493151
+ISNE,hybrid,1,width per hour,8,0.9068493150684932
+ISNE,hybrid,1,width per hour,9,0.8931506849315068
+ISNE,hybrid,1,width per hour,10,0.9041095890410958
+ISNE,hybrid,1,width per hour,11,0.9041095890410958
+ISNE,hybrid,1,width per hour,12,0.9095890410958904
+ISNE,hybrid,1,width per hour,13,0.9148351648351648
+ISNE,hybrid,1,width per hour,14,0.9123287671232877
+ISNE,hybrid,1,width per hour,15,0.9175824175824175
+ISNE,hybrid,1,width per hour,16,0.9258241758241759
+ISNE,hybrid,1,width per hour,17,0.936986301369863
+ISNE,hybrid,1,width per hour,18,0.9424657534246575
+ISNE,hybrid,1,width per hour,19,0.947945205479452
+ISNE,hybrid,1,width per hour,20,0.9424657534246575
+ISNE,hybrid,1,width per hour,21,0.9315068493150684
+ISNE,hybrid,1,width per hour,22,0.9178082191780822
+ISNE,hybrid,1,width per hour,23,0.9013698630136986
+ISNE,hybrid,2,one width,0,0.9643835616438357
+ISNE,hybrid,2,one width,1,0.9672131147540983
+ISNE,hybrid,2,one width,2,0.9560439560439561
+ISNE,hybrid,2,one width,3,0.9616438356164384
+ISNE,hybrid,2,one width,4,0.958904109589041
+ISNE,hybrid,2,one width,5,0.9616438356164384
+ISNE,hybrid,2,one width,6,0.9534246575342465
+ISNE,hybrid,2,one width,7,0.9232876712328767
+ISNE,hybrid,2,one width,8,0.915068493150685
+ISNE,hybrid,2,one width,9,0.8602739726027397
+ISNE,hybrid,2,one width,10,0.8027397260273973
+ISNE,hybrid,2,one width,11,0.7753424657534247
+ISNE,hybrid,2,one width,12,0.7808219178082192
+ISNE,hybrid,2,one width,13,0.7802197802197802
+ISNE,hybrid,2,one width,14,0.8027397260273973
+ISNE,hybrid,2,one width,15,0.8076923076923077
+ISNE,hybrid,2,one width,16,0.8571428571428571
+ISNE,hybrid,2,one width,17,0.9013698630136986
+ISNE,hybrid,2,one width,18,0.9315068493150684
+ISNE,hybrid,2,one width,19,0.9452054794520548
+ISNE,hybrid,2,one width,20,0.9424657534246575
+ISNE,hybrid,2,one width,21,0.9561643835616438
+ISNE,hybrid,2,one width,22,0.9616438356164384
+ISNE,hybrid,2,one width,23,0.9643835616438357
+ISNE,hybrid,2,width per hour,0,0.8986301369863013
+ISNE,hybrid,2,width per hour,1,0.8989071038251366
+ISNE,hybrid,2,width per hour,2,0.8846153846153846
+ISNE,hybrid,2,width per hour,3,0.863013698630137
+ISNE,hybrid,2,width per hour,4,0.873972602739726
+ISNE,hybrid,2,width per hour,5,0.8904109589041096
+ISNE,hybrid,2,width per hour,6,0.873972602739726
+ISNE,hybrid,2,width per hour,7,0.8684931506849315
+ISNE,hybrid,2,width per hour,8,0.8958904109589041
+ISNE,hybrid,2,width per hour,9,0.9178082191780822
+ISNE,hybrid,2,width per hour,10,0.915068493150685
+ISNE,hybrid,2,width per hour,11,0.8986301369863013
+ISNE,hybrid,2,width per hour,12,0.8986301369863013
+ISNE,hybrid,2,width per hour,13,0.8956043956043956
+ISNE,hybrid,2,width per hour,14,0.9232876712328767
+ISNE,hybrid,2,width per hour,15,0.9120879120879121
+ISNE,hybrid,2,width per hour,16,0.9285714285714286
+ISNE,hybrid,2,width per hour,17,0.9342465753424658
+ISNE,hybrid,2,width per hour,18,0.936986301369863
+ISNE,hybrid,2,width per hour,19,0.9424657534246575
+ISNE,hybrid,2,width per hour,20,0.9287671232876712
+ISNE,hybrid,2,width per hour,21,0.936986301369863
+ISNE,hybrid,2,width per hour,22,0.915068493150685
+ISNE,hybrid,2,width per hour,23,0.915068493150685
+ISNE,hybrid,3,one width,0,0.958904109589041
+ISNE,hybrid,3,one width,1,0.9617486338797814
+ISNE,hybrid,3,one width,2,0.9587912087912088
+ISNE,hybrid,3,one width,3,0.9671232876712329
+ISNE,hybrid,3,one width,4,0.9616438356164384
+ISNE,hybrid,3,one width,5,0.947945205479452
+ISNE,hybrid,3,one width,6,0.9397260273972603
+ISNE,hybrid,3,one width,7,0.9424657534246575
+ISNE,hybrid,3,one width,8,0.9123287671232877
+ISNE,hybrid,3,one width,9,0.8493150684931506
+ISNE,hybrid,3,one width,10,0.7835616438356164
+ISNE,hybrid,3,one width,11,0.7671232876712328
+ISNE,hybrid,3,one width,12,0.7643835616438356
+ISNE,hybrid,3,one width,13,0.7637362637362637
+ISNE,hybrid,3,one width,14,0.7753424657534247
+ISNE,hybrid,3,one width,15,0.8131868131868132
+ISNE,hybrid,3,one width,16,0.8543956043956044
+ISNE,hybrid,3,one width,17,0.8904109589041096
+ISNE,hybrid,3,one width,18,0.936986301369863
+ISNE,hybrid,3,one width,19,0.9506849315068493
+ISNE,hybrid,3,one width,20,0.9452054794520548
+ISNE,hybrid,3,one width,21,0.9506849315068493
+ISNE,hybrid,3,one width,22,0.9534246575342465
+ISNE,hybrid,3,one width,23,0.9534246575342465
+ISNE,hybrid,3,width per hour,0,0.9041095890410958
+ISNE,hybrid,3,width per hour,1,0.9016393442622951
+ISNE,hybrid,3,width per hour,2,0.9038461538461539
+ISNE,hybrid,3,width per hour,3,0.873972602739726
+ISNE,hybrid,3,width per hour,4,0.8794520547945206
+ISNE,hybrid,3,width per hour,5,0.873972602739726
+ISNE,hybrid,3,width per hour,6,0.8657534246575342
+ISNE,hybrid,3,width per hour,7,0.8849315068493151
+ISNE,hybrid,3,width per hour,8,0.9095890410958904
+ISNE,hybrid,3,width per hour,9,0.9068493150684932
+ISNE,hybrid,3,width per hour,10,0.8794520547945206
+ISNE,hybrid,3,width per hour,11,0.9013698630136986
+ISNE,hybrid,3,width per hour,12,0.8684931506849315
+ISNE,hybrid,3,width per hour,13,0.9038461538461539
+ISNE,hybrid,3,width per hour,14,0.915068493150685
+ISNE,hybrid,3,width per hour,15,0.8928571428571429
+ISNE,hybrid,3,width per hour,16,0.9038461538461539
+ISNE,hybrid,3,width per hour,17,0.9260273972602739
+ISNE,hybrid,3,width per hour,18,0.915068493150685
+ISNE,hybrid,3,width per hour,19,0.9095890410958904
+ISNE,hybrid,3,width per hour,20,0.9068493150684932
+ISNE,hybrid,3,width per hour,21,0.9178082191780822
+ISNE,hybrid,3,width per hour,22,0.9095890410958904
+ISNE,hybrid,3,width per hour,23,0.9041095890410958
+ISNE,hybrid,4,one width,0,0.9671232876712329
+ISNE,hybrid,4,one width,1,0.9726775956284153
+ISNE,hybrid,4,one width,2,0.9642857142857143
+ISNE,hybrid,4,one width,3,0.9698630136986301
+ISNE,hybrid,4,one width,4,0.9726027397260274
+ISNE,hybrid,4,one width,5,0.9643835616438357
+ISNE,hybrid,4,one width,6,0.947945205479452
+ISNE,hybrid,4,one width,7,0.9287671232876712
+ISNE,hybrid,4,one width,8,0.9315068493150684
+ISNE,hybrid,4,one width,9,0.8575342465753425
+ISNE,hybrid,4,one width,10,0.8027397260273973
+ISNE,hybrid,4,one width,11,0.7890410958904109
+ISNE,hybrid,4,one width,12,0.7780821917808219
+ISNE,hybrid,4,one width,13,0.782967032967033
+ISNE,hybrid,4,one width,14,0.7863013698630137
+ISNE,hybrid,4,one width,15,0.8214285714285714
+ISNE,hybrid,4,one width,16,0.8736263736263736
+ISNE,hybrid,4,one width,17,0.9041095890410958
+ISNE,hybrid,4,one width,18,0.9315068493150684
+ISNE,hybrid,4,one width,19,0.9506849315068493
+ISNE,hybrid,4,one width,20,0.9452054794520548
+ISNE,hybrid,4,one width,21,0.9561643835616438
+ISNE,hybrid,4,one width,22,0.9616438356164384
+ISNE,hybrid,4,one width,23,0.9616438356164384
+ISNE,hybrid,4,width per hour,0,0.8986301369863013
+ISNE,hybrid,4,width per hour,1,0.9016393442622951
+ISNE,hybrid,4,width per hour,2,0.9120879120879121
+ISNE,hybrid,4,width per hour,3,0.8904109589041096
+ISNE,hybrid,4,width per hour,4,0.8876712328767123
+ISNE,hybrid,4,width per hour,5,0.8712328767123287
+ISNE,hybrid,4,width per hour,6,0.8958904109589041
+ISNE,hybrid,4,width per hour,7,0.873972602739726
+ISNE,hybrid,4,width per hour,8,0.9123287671232877
+ISNE,hybrid,4,width per hour,9,0.9095890410958904
+ISNE,hybrid,4,width per hour,10,0.9178082191780822
+ISNE,hybrid,4,width per hour,11,0.9178082191780822
+ISNE,hybrid,4,width per hour,12,0.9068493150684932
+ISNE,hybrid,4,width per hour,13,0.8983516483516484
+ISNE,hybrid,4,width per hour,14,0.8931506849315068
+ISNE,hybrid,4,width per hour,15,0.9120879120879121
+ISNE,hybrid,4,width per hour,16,0.9203296703296703
+ISNE,hybrid,4,width per hour,17,0.9315068493150684
+ISNE,hybrid,4,width per hour,18,0.9260273972602739
+ISNE,hybrid,4,width per hour,19,0.9342465753424658
+ISNE,hybrid,4,width per hour,20,0.9123287671232877
+ISNE,hybrid,4,width per hour,21,0.9095890410958904
+ISNE,hybrid,4,width per hour,22,0.9123287671232877
+ISNE,hybrid,4,width per hour,23,0.9178082191780822
+ISNE,lstm,0,one width,0,0.9643835616438357
+ISNE,lstm,0,one width,1,0.9726775956284153
+ISNE,lstm,0,one width,2,0.9752747252747253
+ISNE,lstm,0,one width,3,0.9753424657534246
+ISNE,lstm,0,one width,4,0.9698630136986301
+ISNE,lstm,0,one width,5,0.9643835616438357
+ISNE,lstm,0,one width,6,0.9506849315068493
+ISNE,lstm,0,one width,7,0.9232876712328767
+ISNE,lstm,0,one width,8,0.9178082191780822
+ISNE,lstm,0,one width,9,0.8465753424657534
+ISNE,lstm,0,one width,10,0.7972602739726027
+ISNE,lstm,0,one width,11,0.7698630136986301
+ISNE,lstm,0,one width,12,0.7589041095890411
+ISNE,lstm,0,one width,13,0.7664835164835165
+ISNE,lstm,0,one width,14,0.7780821917808219
+ISNE,lstm,0,one width,15,0.8076923076923077
+ISNE,lstm,0,one width,16,0.8571428571428571
+ISNE,lstm,0,one width,17,0.9068493150684932
+ISNE,lstm,0,one width,18,0.9424657534246575
+ISNE,lstm,0,one width,19,0.9561643835616438
+ISNE,lstm,0,one width,20,0.958904109589041
+ISNE,lstm,0,one width,21,0.958904109589041
+ISNE,lstm,0,one width,22,0.9643835616438357
+ISNE,lstm,0,one width,23,0.958904109589041
+ISNE,lstm,0,width per hour,0,0.8986301369863013
+ISNE,lstm,0,width per hour,1,0.9016393442622951
+ISNE,lstm,0,width per hour,2,0.8928571428571429
+ISNE,lstm,0,width per hour,3,0.8657534246575342
+ISNE,lstm,0,width per hour,4,0.8794520547945206
+ISNE,lstm,0,width per hour,5,0.8876712328767123
+ISNE,lstm,0,width per hour,6,0.8657534246575342
+ISNE,lstm,0,width per hour,7,0.873972602739726
+ISNE,lstm,0,width per hour,8,0.9013698630136986
+ISNE,lstm,0,width per hour,9,0.9013698630136986
+ISNE,lstm,0,width per hour,10,0.9095890410958904
+ISNE,lstm,0,width per hour,11,0.8986301369863013
+ISNE,lstm,0,width per hour,12,0.9041095890410958
+ISNE,lstm,0,width per hour,13,0.9065934065934066
+ISNE,lstm,0,width per hour,14,0.8904109589041096
+ISNE,lstm,0,width per hour,15,0.8983516483516484
+ISNE,lstm,0,width per hour,16,0.9010989010989011
+ISNE,lstm,0,width per hour,17,0.9232876712328767
+ISNE,lstm,0,width per hour,18,0.9260273972602739
+ISNE,lstm,0,width per hour,19,0.9260273972602739
+ISNE,lstm,0,width per hour,20,0.915068493150685
+ISNE,lstm,0,width per hour,21,0.9095890410958904
+ISNE,lstm,0,width per hour,22,0.9095890410958904
+ISNE,lstm,0,width per hour,23,0.9178082191780822
+ISNE,lstm,1,one width,0,0.9616438356164384
+ISNE,lstm,1,one width,1,0.9644808743169399
+ISNE,lstm,1,one width,2,0.978021978021978
+ISNE,lstm,1,one width,3,0.9671232876712329
+ISNE,lstm,1,one width,4,0.9726027397260274
+ISNE,lstm,1,one width,5,0.9671232876712329
+ISNE,lstm,1,one width,6,0.9561643835616438
+ISNE,lstm,1,one width,7,0.9397260273972603
+ISNE,lstm,1,one width,8,0.9232876712328767
+ISNE,lstm,1,one width,9,0.852054794520548
+ISNE,lstm,1,one width,10,0.8082191780821918
+ISNE,lstm,1,one width,11,0.7808219178082192
+ISNE,lstm,1,one width,12,0.7616438356164383
+ISNE,lstm,1,one width,13,0.7802197802197802
+ISNE,lstm,1,one width,14,0.7780821917808219
+ISNE,lstm,1,one width,15,0.8076923076923077
+ISNE,lstm,1,one width,16,0.8736263736263736
+ISNE,lstm,1,one width,17,0.915068493150685
+ISNE,lstm,1,one width,18,0.9315068493150684
+ISNE,lstm,1,one width,19,0.9561643835616438
+ISNE,lstm,1,one width,20,0.9561643835616438
+ISNE,lstm,1,one width,21,0.9506849315068493
+ISNE,lstm,1,one width,22,0.9643835616438357
+ISNE,lstm,1,one width,23,0.9698630136986301
+ISNE,lstm,1,width per hour,0,0.9041095890410958
+ISNE,lstm,1,width per hour,1,0.9043715846994536
+ISNE,lstm,1,width per hour,2,0.9010989010989011
+ISNE,lstm,1,width per hour,3,0.8821917808219178
+ISNE,lstm,1,width per hour,4,0.8767123287671232
+ISNE,lstm,1,width per hour,5,0.8904109589041096
+ISNE,lstm,1,width per hour,6,0.8602739726027397
+ISNE,lstm,1,width per hour,7,0.873972602739726
+ISNE,lstm,1,width per hour,8,0.8986301369863013
+ISNE,lstm,1,width per hour,9,0.9123287671232877
+ISNE,lstm,1,width per hour,10,0.9068493150684932
+ISNE,lstm,1,width per hour,11,0.9041095890410958
+ISNE,lstm,1,width per hour,12,0.9205479452054794
+ISNE,lstm,1,width per hour,13,0.9038461538461539
+ISNE,lstm,1,width per hour,14,0.8958904109589041
+ISNE,lstm,1,width per hour,15,0.8983516483516484
+ISNE,lstm,1,width per hour,16,0.9120879120879121
+ISNE,lstm,1,width per hour,17,0.9260273972602739
+ISNE,lstm,1,width per hour,18,0.9260273972602739
+ISNE,lstm,1,width per hour,19,0.936986301369863
+ISNE,lstm,1,width per hour,20,0.915068493150685
+ISNE,lstm,1,width per hour,21,0.9315068493150684
+ISNE,lstm,1,width per hour,22,0.9260273972602739
+ISNE,lstm,1,width per hour,23,0.9205479452054794
+ISNE,lstm,2,one width,0,0.9643835616438357
+ISNE,lstm,2,one width,1,0.9754098360655737
+ISNE,lstm,2,one width,2,0.978021978021978
+ISNE,lstm,2,one width,3,0.9780821917808219
+ISNE,lstm,2,one width,4,0.9753424657534246
+ISNE,lstm,2,one width,5,0.9698630136986301
+ISNE,lstm,2,one width,6,0.9561643835616438
+ISNE,lstm,2,one width,7,0.9342465753424658
+ISNE,lstm,2,one width,8,0.9205479452054794
+ISNE,lstm,2,one width,9,0.873972602739726
+ISNE,lstm,2,one width,10,0.7917808219178082
+ISNE,lstm,2,one width,11,0.7643835616438356
+ISNE,lstm,2,one width,12,0.7671232876712328
+ISNE,lstm,2,one width,13,0.7664835164835165
+ISNE,lstm,2,one width,14,0.7945205479452054
+ISNE,lstm,2,one width,15,0.8186813186813187
+ISNE,lstm,2,one width,16,0.8653846153846154
+ISNE,lstm,2,one width,17,0.8986301369863013
+ISNE,lstm,2,one width,18,0.9452054794520548
+ISNE,lstm,2,one width,19,0.9506849315068493
+ISNE,lstm,2,one width,20,0.9561643835616438
+ISNE,lstm,2,one width,21,0.958904109589041
+ISNE,lstm,2,one width,22,0.9671232876712329
+ISNE,lstm,2,one width,23,0.9643835616438357
+ISNE,lstm,2,width per hour,0,0.8958904109589041
+ISNE,lstm,2,width per hour,1,0.9043715846994536
+ISNE,lstm,2,width per hour,2,0.9010989010989011
+ISNE,lstm,2,width per hour,3,0.8767123287671232
+ISNE,lstm,2,width per hour,4,0.8712328767123287
+ISNE,lstm,2,width per hour,5,0.8712328767123287
+ISNE,lstm,2,width per hour,6,0.8575342465753425
+ISNE,lstm,2,width per hour,7,0.873972602739726
+ISNE,lstm,2,width per hour,8,0.8958904109589041
+ISNE,lstm,2,width per hour,9,0.9013698630136986
+ISNE,lstm,2,width per hour,10,0.9095890410958904
+ISNE,lstm,2,width per hour,11,0.915068493150685
+ISNE,lstm,2,width per hour,12,0.9041095890410958
+ISNE,lstm,2,width per hour,13,0.9038461538461539
+ISNE,lstm,2,width per hour,14,0.9041095890410958
+ISNE,lstm,2,width per hour,15,0.9065934065934066
+ISNE,lstm,2,width per hour,16,0.9010989010989011
+ISNE,lstm,2,width per hour,17,0.9123287671232877
+ISNE,lstm,2,width per hour,18,0.936986301369863
+ISNE,lstm,2,width per hour,19,0.9315068493150684
+ISNE,lstm,2,width per hour,20,0.915068493150685
+ISNE,lstm,2,width per hour,21,0.9178082191780822
+ISNE,lstm,2,width per hour,22,0.9260273972602739
+ISNE,lstm,2,width per hour,23,0.9178082191780822
+ISNE,lstm,3,one width,0,0.9643835616438357
+ISNE,lstm,3,one width,1,0.9699453551912568
+ISNE,lstm,3,one width,2,0.9752747252747253
+ISNE,lstm,3,one width,3,0.9698630136986301
+ISNE,lstm,3,one width,4,0.9726027397260274
+ISNE,lstm,3,one width,5,0.9643835616438357
+ISNE,lstm,3,one width,6,0.9506849315068493
+ISNE,lstm,3,one width,7,0.9342465753424658
+ISNE,lstm,3,one width,8,0.9178082191780822
+ISNE,lstm,3,one width,9,0.8684931506849315
+ISNE,lstm,3,one width,10,0.8164383561643835
+ISNE,lstm,3,one width,11,0.7698630136986301
+ISNE,lstm,3,one width,12,0.7726027397260274
+ISNE,lstm,3,one width,13,0.7802197802197802
+ISNE,lstm,3,one width,14,0.7890410958904109
+ISNE,lstm,3,one width,15,0.8269230769230769
+ISNE,lstm,3,one width,16,0.8736263736263736
+ISNE,lstm,3,one width,17,0.8986301369863013
+ISNE,lstm,3,one width,18,0.936986301369863
+ISNE,lstm,3,one width,19,0.9452054794520548
+ISNE,lstm,3,one width,20,0.9561643835616438
+ISNE,lstm,3,one width,21,0.958904109589041
+ISNE,lstm,3,one width,22,0.9698630136986301
+ISNE,lstm,3,one width,23,0.9671232876712329
+ISNE,lstm,3,width per hour,0,0.8958904109589041
+ISNE,lstm,3,width per hour,1,0.8989071038251366
+ISNE,lstm,3,width per hour,2,0.9065934065934066
+ISNE,lstm,3,width per hour,3,0.8876712328767123
+ISNE,lstm,3,width per hour,4,0.8712328767123287
+ISNE,lstm,3,width per hour,5,0.873972602739726
+ISNE,lstm,3,width per hour,6,0.863013698630137
+ISNE,lstm,3,width per hour,7,0.8794520547945206
+ISNE,lstm,3,width per hour,8,0.8821917808219178
+ISNE,lstm,3,width per hour,9,0.915068493150685
+ISNE,lstm,3,width per hour,10,0.9178082191780822
+ISNE,lstm,3,width per hour,11,0.9013698630136986
+ISNE,lstm,3,width per hour,12,0.9232876712328767
+ISNE,lstm,3,width per hour,13,0.9120879120879121
+ISNE,lstm,3,width per hour,14,0.8986301369863013
+ISNE,lstm,3,width per hour,15,0.9010989010989011
+ISNE,lstm,3,width per hour,16,0.9010989010989011
+ISNE,lstm,3,width per hour,17,0.936986301369863
+ISNE,lstm,3,width per hour,18,0.8986301369863013
+ISNE,lstm,3,width per hour,19,0.915068493150685
+ISNE,lstm,3,width per hour,20,0.9287671232876712
+ISNE,lstm,3,width per hour,21,0.9205479452054794
+ISNE,lstm,3,width per hour,22,0.9205479452054794
+ISNE,lstm,3,width per hour,23,0.9205479452054794
+ISNE,lstm,4,one width,0,0.9643835616438357
+ISNE,lstm,4,one width,1,0.9672131147540983
+ISNE,lstm,4,one width,2,0.978021978021978
+ISNE,lstm,4,one width,3,0.9726027397260274
+ISNE,lstm,4,one width,4,0.9698630136986301
+ISNE,lstm,4,one width,5,0.9698630136986301
+ISNE,lstm,4,one width,6,0.9534246575342465
+ISNE,lstm,4,one width,7,0.9342465753424658
+ISNE,lstm,4,one width,8,0.915068493150685
+ISNE,lstm,4,one width,9,0.8657534246575342
+ISNE,lstm,4,one width,10,0.7890410958904109
+ISNE,lstm,4,one width,11,0.7561643835616438
+ISNE,lstm,4,one width,12,0.7671232876712328
+ISNE,lstm,4,one width,13,0.7774725274725275
+ISNE,lstm,4,one width,14,0.7835616438356164
+ISNE,lstm,4,one width,15,0.8186813186813187
+ISNE,lstm,4,one width,16,0.8653846153846154
+ISNE,lstm,4,one width,17,0.8931506849315068
+ISNE,lstm,4,one width,18,0.9397260273972603
+ISNE,lstm,4,one width,19,0.9534246575342465
+ISNE,lstm,4,one width,20,0.958904109589041
+ISNE,lstm,4,one width,21,0.9561643835616438
+ISNE,lstm,4,one width,22,0.9698630136986301
+ISNE,lstm,4,one width,23,0.9643835616438357
+ISNE,lstm,4,width per hour,0,0.8931506849315068
+ISNE,lstm,4,width per hour,1,0.9016393442622951
+ISNE,lstm,4,width per hour,2,0.8956043956043956
+ISNE,lstm,4,width per hour,3,0.873972602739726
+ISNE,lstm,4,width per hour,4,0.873972602739726
+ISNE,lstm,4,width per hour,5,0.8876712328767123
+ISNE,lstm,4,width per hour,6,0.8684931506849315
+ISNE,lstm,4,width per hour,7,0.873972602739726
+ISNE,lstm,4,width per hour,8,0.8904109589041096
+ISNE,lstm,4,width per hour,9,0.9041095890410958
+ISNE,lstm,4,width per hour,10,0.9178082191780822
+ISNE,lstm,4,width per hour,11,0.9068493150684932
+ISNE,lstm,4,width per hour,12,0.8958904109589041
+ISNE,lstm,4,width per hour,13,0.9010989010989011
+ISNE,lstm,4,width per hour,14,0.9095890410958904
+ISNE,lstm,4,width per hour,15,0.9010989010989011
+ISNE,lstm,4,width per hour,16,0.9038461538461539
+ISNE,lstm,4,width per hour,17,0.9205479452054794
+ISNE,lstm,4,width per hour,18,0.9342465753424658
+ISNE,lstm,4,width per hour,19,0.9287671232876712
+ISNE,lstm,4,width per hour,20,0.9205479452054794
+ISNE,lstm,4,width per hour,21,0.9287671232876712
+ISNE,lstm,4,width per hour,22,0.9123287671232877
+ISNE,lstm,4,width per hour,23,0.9287671232876712
+ISNE,mlp,0,one width,0,0.9671232876712329
+ISNE,mlp,0,one width,1,0.9644808743169399
+ISNE,mlp,0,one width,2,0.9615384615384616
+ISNE,mlp,0,one width,3,0.9671232876712329
+ISNE,mlp,0,one width,4,0.9726027397260274
+ISNE,mlp,0,one width,5,0.9671232876712329
+ISNE,mlp,0,one width,6,0.9534246575342465
+ISNE,mlp,0,one width,7,0.9342465753424658
+ISNE,mlp,0,one width,8,0.9232876712328767
+ISNE,mlp,0,one width,9,0.8465753424657534
+ISNE,mlp,0,one width,10,0.8
+ISNE,mlp,0,one width,11,0.7808219178082192
+ISNE,mlp,0,one width,12,0.7561643835616438
+ISNE,mlp,0,one width,13,0.760989010989011
+ISNE,mlp,0,one width,14,0.7698630136986301
+ISNE,mlp,0,one width,15,0.7967032967032966
+ISNE,mlp,0,one width,16,0.8516483516483516
+ISNE,mlp,0,one width,17,0.9041095890410958
+ISNE,mlp,0,one width,18,0.915068493150685
+ISNE,mlp,0,one width,19,0.9342465753424658
+ISNE,mlp,0,one width,20,0.9424657534246575
+ISNE,mlp,0,one width,21,0.947945205479452
+ISNE,mlp,0,one width,22,0.958904109589041
+ISNE,mlp,0,one width,23,0.958904109589041
+ISNE,mlp,0,width per hour,0,0.9013698630136986
+ISNE,mlp,0,width per hour,1,0.8879781420765027
+ISNE,mlp,0,width per hour,2,0.8928571428571429
+ISNE,mlp,0,width per hour,3,0.8849315068493151
+ISNE,mlp,0,width per hour,4,0.8849315068493151
+ISNE,mlp,0,width per hour,5,0.8958904109589041
+ISNE,mlp,0,width per hour,6,0.8849315068493151
+ISNE,mlp,0,width per hour,7,0.8712328767123287
+ISNE,mlp,0,width per hour,8,0.9095890410958904
+ISNE,mlp,0,width per hour,9,0.9041095890410958
+ISNE,mlp,0,width per hour,10,0.8904109589041096
+ISNE,mlp,0,width per hour,11,0.8986301369863013
+ISNE,mlp,0,width per hour,12,0.8712328767123287
+ISNE,mlp,0,width per hour,13,0.8928571428571429
+ISNE,mlp,0,width per hour,14,0.8876712328767123
+ISNE,mlp,0,width per hour,15,0.8763736263736264
+ISNE,mlp,0,width per hour,16,0.9010989010989011
+ISNE,mlp,0,width per hour,17,0.9095890410958904
+ISNE,mlp,0,width per hour,18,0.9068493150684932
+ISNE,mlp,0,width per hour,19,0.9178082191780822
+ISNE,mlp,0,width per hour,20,0.9232876712328767
+ISNE,mlp,0,width per hour,21,0.9260273972602739
+ISNE,mlp,0,width per hour,22,0.9123287671232877
+ISNE,mlp,0,width per hour,23,0.8958904109589041
+ISNE,mlp,1,one width,0,0.9643835616438357
+ISNE,mlp,1,one width,1,0.9644808743169399
+ISNE,mlp,1,one width,2,0.9752747252747253
+ISNE,mlp,1,one width,3,0.9753424657534246
+ISNE,mlp,1,one width,4,0.9726027397260274
+ISNE,mlp,1,one width,5,0.9643835616438357
+ISNE,mlp,1,one width,6,0.9452054794520548
+ISNE,mlp,1,one width,7,0.9260273972602739
+ISNE,mlp,1,one width,8,0.9095890410958904
+ISNE,mlp,1,one width,9,0.8547945205479452
+ISNE,mlp,1,one width,10,0.7917808219178082
+ISNE,mlp,1,one width,11,0.7753424657534247
+ISNE,mlp,1,one width,12,0.7589041095890411
+ISNE,mlp,1,one width,13,0.760989010989011
+ISNE,mlp,1,one width,14,0.7917808219178082
+ISNE,mlp,1,one width,15,0.8131868131868132
+ISNE,mlp,1,one width,16,0.8708791208791209
+ISNE,mlp,1,one width,17,0.8986301369863013
+ISNE,mlp,1,one width,18,0.9342465753424658
+ISNE,mlp,1,one width,19,0.936986301369863
+ISNE,mlp,1,one width,20,0.947945205479452
+ISNE,mlp,1,one width,21,0.9506849315068493
+ISNE,mlp,1,one width,22,0.9616438356164384
+ISNE,mlp,1,one width,23,0.9643835616438357
+ISNE,mlp,1,width per hour,0,0.9013698630136986
+ISNE,mlp,1,width per hour,1,0.907103825136612
+ISNE,mlp,1,width per hour,2,0.9038461538461539
+ISNE,mlp,1,width per hour,3,0.8931506849315068
+ISNE,mlp,1,width per hour,4,0.8821917808219178
+ISNE,mlp,1,width per hour,5,0.8712328767123287
+ISNE,mlp,1,width per hour,6,0.8684931506849315
+ISNE,mlp,1,width per hour,7,0.8986301369863013
+ISNE,mlp,1,width per hour,8,0.8849315068493151
+ISNE,mlp,1,width per hour,9,0.9178082191780822
+ISNE,mlp,1,width per hour,10,0.8904109589041096
+ISNE,mlp,1,width per hour,11,0.8794520547945206
+ISNE,mlp,1,width per hour,12,0.8821917808219178
+ISNE,mlp,1,width per hour,13,0.8818681318681318
+ISNE,mlp,1,width per hour,14,0.9041095890410958
+ISNE,mlp,1,width per hour,15,0.8846153846153846
+ISNE,mlp,1,width per hour,16,0.9093406593406593
+ISNE,mlp,1,width per hour,17,0.9041095890410958
+ISNE,mlp,1,width per hour,18,0.9123287671232877
+ISNE,mlp,1,width per hour,19,0.9315068493150684
+ISNE,mlp,1,width per hour,20,0.9232876712328767
+ISNE,mlp,1,width per hour,21,0.9232876712328767
+ISNE,mlp,1,width per hour,22,0.9232876712328767
+ISNE,mlp,1,width per hour,23,0.9013698630136986
+ISNE,mlp,2,one width,0,0.9671232876712329
+ISNE,mlp,2,one width,1,0.9726775956284153
+ISNE,mlp,2,one width,2,0.978021978021978
+ISNE,mlp,2,one width,3,0.9726027397260274
+ISNE,mlp,2,one width,4,0.9726027397260274
+ISNE,mlp,2,one width,5,0.9698630136986301
+ISNE,mlp,2,one width,6,0.9643835616438357
+ISNE,mlp,2,one width,7,0.9534246575342465
+ISNE,mlp,2,one width,8,0.9260273972602739
+ISNE,mlp,2,one width,9,0.8575342465753425
+ISNE,mlp,2,one width,10,0.8054794520547945
+ISNE,mlp,2,one width,11,0.7863013698630137
+ISNE,mlp,2,one width,12,0.7643835616438356
+ISNE,mlp,2,one width,13,0.7747252747252747
+ISNE,mlp,2,one width,14,0.7890410958904109
+ISNE,mlp,2,one width,15,0.8076923076923077
+ISNE,mlp,2,one width,16,0.8598901098901099
+ISNE,mlp,2,one width,17,0.9123287671232877
+ISNE,mlp,2,one width,18,0.9452054794520548
+ISNE,mlp,2,one width,19,0.947945205479452
+ISNE,mlp,2,one width,20,0.9534246575342465
+ISNE,mlp,2,one width,21,0.958904109589041
+ISNE,mlp,2,one width,22,0.9671232876712329
+ISNE,mlp,2,one width,23,0.9726027397260274
+ISNE,mlp,2,width per hour,0,0.9068493150684932
+ISNE,mlp,2,width per hour,1,0.9153005464480874
+ISNE,mlp,2,width per hour,2,0.9148351648351648
+ISNE,mlp,2,width per hour,3,0.8931506849315068
+ISNE,mlp,2,width per hour,4,0.8931506849315068
+ISNE,mlp,2,width per hour,5,0.8958904109589041
+ISNE,mlp,2,width per hour,6,0.873972602739726
+ISNE,mlp,2,width per hour,7,0.8849315068493151
+ISNE,mlp,2,width per hour,8,0.8986301369863013
+ISNE,mlp,2,width per hour,9,0.9041095890410958
+ISNE,mlp,2,width per hour,10,0.8986301369863013
+ISNE,mlp,2,width per hour,11,0.9041095890410958
+ISNE,mlp,2,width per hour,12,0.8876712328767123
+ISNE,mlp,2,width per hour,13,0.8983516483516484
+ISNE,mlp,2,width per hour,14,0.8684931506849315
+ISNE,mlp,2,width per hour,15,0.8873626373626373
+ISNE,mlp,2,width per hour,16,0.9148351648351648
+ISNE,mlp,2,width per hour,17,0.9205479452054794
+ISNE,mlp,2,width per hour,18,0.947945205479452
+ISNE,mlp,2,width per hour,19,0.9287671232876712
+ISNE,mlp,2,width per hour,20,0.9397260273972603
+ISNE,mlp,2,width per hour,21,0.9232876712328767
+ISNE,mlp,2,width per hour,22,0.9232876712328767
+ISNE,mlp,2,width per hour,23,0.9205479452054794
+ISNE,mlp,3,one width,0,0.9643835616438357
+ISNE,mlp,3,one width,1,0.9699453551912568
+ISNE,mlp,3,one width,2,0.967032967032967
+ISNE,mlp,3,one width,3,0.9671232876712329
+ISNE,mlp,3,one width,4,0.9671232876712329
+ISNE,mlp,3,one width,5,0.9534246575342465
+ISNE,mlp,3,one width,6,0.9397260273972603
+ISNE,mlp,3,one width,7,0.936986301369863
+ISNE,mlp,3,one width,8,0.915068493150685
+ISNE,mlp,3,one width,9,0.8657534246575342
+ISNE,mlp,3,one width,10,0.7917808219178082
+ISNE,mlp,3,one width,11,0.7671232876712328
+ISNE,mlp,3,one width,12,0.7506849315068493
+ISNE,mlp,3,one width,13,0.7664835164835165
+ISNE,mlp,3,one width,14,0.7753424657534247
+ISNE,mlp,3,one width,15,0.8021978021978022
+ISNE,mlp,3,one width,16,0.8708791208791209
+ISNE,mlp,3,one width,17,0.9068493150684932
+ISNE,mlp,3,one width,18,0.9315068493150684
+ISNE,mlp,3,one width,19,0.9397260273972603
+ISNE,mlp,3,one width,20,0.9424657534246575
+ISNE,mlp,3,one width,21,0.9506849315068493
+ISNE,mlp,3,one width,22,0.9643835616438357
+ISNE,mlp,3,one width,23,0.9616438356164384
+ISNE,mlp,3,width per hour,0,0.9013698630136986
+ISNE,mlp,3,width per hour,1,0.8961748633879781
+ISNE,mlp,3,width per hour,2,0.9065934065934066
+ISNE,mlp,3,width per hour,3,0.8767123287671232
+ISNE,mlp,3,width per hour,4,0.8821917808219178
+ISNE,mlp,3,width per hour,5,0.8794520547945206
+ISNE,mlp,3,width per hour,6,0.8794520547945206
+ISNE,mlp,3,width per hour,7,0.8821917808219178
+ISNE,mlp,3,width per hour,8,0.9013698630136986
+ISNE,mlp,3,width per hour,9,0.9232876712328767
+ISNE,mlp,3,width per hour,10,0.9205479452054794
+ISNE,mlp,3,width per hour,11,0.9178082191780822
+ISNE,mlp,3,width per hour,12,0.8876712328767123
+ISNE,mlp,3,width per hour,13,0.9120879120879121
+ISNE,mlp,3,width per hour,14,0.9123287671232877
+ISNE,mlp,3,width per hour,15,0.9148351648351648
+ISNE,mlp,3,width per hour,16,0.9203296703296703
+ISNE,mlp,3,width per hour,17,0.936986301369863
+ISNE,mlp,3,width per hour,18,0.9342465753424658
+ISNE,mlp,3,width per hour,19,0.936986301369863
+ISNE,mlp,3,width per hour,20,0.9342465753424658
+ISNE,mlp,3,width per hour,21,0.9232876712328767
+ISNE,mlp,3,width per hour,22,0.9178082191780822
+ISNE,mlp,3,width per hour,23,0.915068493150685
+ISNE,mlp,4,one width,0,0.9726027397260274
+ISNE,mlp,4,one width,1,0.9699453551912568
+ISNE,mlp,4,one width,2,0.978021978021978
+ISNE,mlp,4,one width,3,0.9671232876712329
+ISNE,mlp,4,one width,4,0.9698630136986301
+ISNE,mlp,4,one width,5,0.9671232876712329
+ISNE,mlp,4,one width,6,0.9452054794520548
+ISNE,mlp,4,one width,7,0.9397260273972603
+ISNE,mlp,4,one width,8,0.9041095890410958
+ISNE,mlp,4,one width,9,0.8657534246575342
+ISNE,mlp,4,one width,10,0.7890410958904109
+ISNE,mlp,4,one width,11,0.7561643835616438
+ISNE,mlp,4,one width,12,0.7424657534246575
+ISNE,mlp,4,one width,13,0.7252747252747253
+ISNE,mlp,4,one width,14,0.7726027397260274
+ISNE,mlp,4,one width,15,0.7939560439560439
+ISNE,mlp,4,one width,16,0.8571428571428571
+ISNE,mlp,4,one width,17,0.8931506849315068
+ISNE,mlp,4,one width,18,0.9287671232876712
+ISNE,mlp,4,one width,19,0.9534246575342465
+ISNE,mlp,4,one width,20,0.958904109589041
+ISNE,mlp,4,one width,21,0.9616438356164384
+ISNE,mlp,4,one width,22,0.9643835616438357
+ISNE,mlp,4,one width,23,0.958904109589041
+ISNE,mlp,4,width per hour,0,0.8931506849315068
+ISNE,mlp,4,width per hour,1,0.8715846994535519
+ISNE,mlp,4,width per hour,2,0.8791208791208791
+ISNE,mlp,4,width per hour,3,0.873972602739726
+ISNE,mlp,4,width per hour,4,0.8821917808219178
+ISNE,mlp,4,width per hour,5,0.8904109589041096
+ISNE,mlp,4,width per hour,6,0.8712328767123287
+ISNE,mlp,4,width per hour,7,0.873972602739726
+ISNE,mlp,4,width per hour,8,0.8931506849315068
+ISNE,mlp,4,width per hour,9,0.9095890410958904
+ISNE,mlp,4,width per hour,10,0.8958904109589041
+ISNE,mlp,4,width per hour,11,0.8821917808219178
+ISNE,mlp,4,width per hour,12,0.8958904109589041
+ISNE,mlp,4,width per hour,13,0.8983516483516484
+ISNE,mlp,4,width per hour,14,0.8958904109589041
+ISNE,mlp,4,width per hour,15,0.9010989010989011
+ISNE,mlp,4,width per hour,16,0.9120879120879121
+ISNE,mlp,4,width per hour,17,0.9205479452054794
+ISNE,mlp,4,width per hour,18,0.9205479452054794
+ISNE,mlp,4,width per hour,19,0.9232876712328767
+ISNE,mlp,4,width per hour,20,0.9315068493150684
+ISNE,mlp,4,width per hour,21,0.9260273972602739
+ISNE,mlp,4,width per hour,22,0.9260273972602739
+ISNE,mlp,4,width per hour,23,0.9013698630136986
+ISNE,ridge,0,one width,0,0.9698630136986301
+ISNE,ridge,0,one width,1,0.9754098360655737
+ISNE,ridge,0,one width,2,0.9807692307692307
+ISNE,ridge,0,one width,3,0.9808219178082191
+ISNE,ridge,0,one width,4,0.9753424657534246
+ISNE,ridge,0,one width,5,0.9698630136986301
+ISNE,ridge,0,one width,6,0.9506849315068493
+ISNE,ridge,0,one width,7,0.9342465753424658
+ISNE,ridge,0,one width,8,0.9315068493150684
+ISNE,ridge,0,one width,9,0.873972602739726
+ISNE,ridge,0,one width,10,0.8082191780821918
+ISNE,ridge,0,one width,11,0.7671232876712328
+ISNE,ridge,0,one width,12,0.7780821917808219
+ISNE,ridge,0,one width,13,0.7664835164835165
+ISNE,ridge,0,one width,14,0.7917808219178082
+ISNE,ridge,0,one width,15,0.8269230769230769
+ISNE,ridge,0,one width,16,0.8708791208791209
+ISNE,ridge,0,one width,17,0.9013698630136986
+ISNE,ridge,0,one width,18,0.9424657534246575
+ISNE,ridge,0,one width,19,0.9506849315068493
+ISNE,ridge,0,one width,20,0.9561643835616438
+ISNE,ridge,0,one width,21,0.958904109589041
+ISNE,ridge,0,one width,22,0.9616438356164384
+ISNE,ridge,0,one width,23,0.9616438356164384
+ISNE,ridge,0,width per hour,0,0.8931506849315068
+ISNE,ridge,0,width per hour,1,0.8989071038251366
+ISNE,ridge,0,width per hour,2,0.9010989010989011
+ISNE,ridge,0,width per hour,3,0.8794520547945206
+ISNE,ridge,0,width per hour,4,0.8712328767123287
+ISNE,ridge,0,width per hour,5,0.8794520547945206
+ISNE,ridge,0,width per hour,6,0.8602739726027397
+ISNE,ridge,0,width per hour,7,0.8794520547945206
+ISNE,ridge,0,width per hour,8,0.8931506849315068
+ISNE,ridge,0,width per hour,9,0.9013698630136986
+ISNE,ridge,0,width per hour,10,0.915068493150685
+ISNE,ridge,0,width per hour,11,0.9123287671232877
+ISNE,ridge,0,width per hour,12,0.915068493150685
+ISNE,ridge,0,width per hour,13,0.9093406593406593
+ISNE,ridge,0,width per hour,14,0.9041095890410958
+ISNE,ridge,0,width per hour,15,0.9065934065934066
+ISNE,ridge,0,width per hour,16,0.9038461538461539
+ISNE,ridge,0,width per hour,17,0.9178082191780822
+ISNE,ridge,0,width per hour,18,0.9232876712328767
+ISNE,ridge,0,width per hour,19,0.9342465753424658
+ISNE,ridge,0,width per hour,20,0.9232876712328767
+ISNE,ridge,0,width per hour,21,0.9178082191780822
+ISNE,ridge,0,width per hour,22,0.9205479452054794
+ISNE,ridge,0,width per hour,23,0.915068493150685
+ERCO,snaive,0,one width,0,0.9504132231404959
+ERCO,snaive,0,one width,1,0.9532967032967034
+ERCO,snaive,0,one width,2,0.9530386740331491
+ERCO,snaive,0,one width,3,0.9614325068870524
+ERCO,snaive,0,one width,4,0.9586776859504132
+ERCO,snaive,0,one width,5,0.9504132231404959
+ERCO,snaive,0,one width,6,0.9421487603305785
+ERCO,snaive,0,one width,7,0.9338842975206612
+ERCO,snaive,0,one width,8,0.953168044077135
+ERCO,snaive,0,one width,9,0.9476584022038568
+ERCO,snaive,0,one width,10,0.9559228650137741
+ERCO,snaive,0,one width,11,0.9256198347107438
+ERCO,snaive,0,one width,12,0.8980716253443526
+ERCO,snaive,0,one width,13,0.8705234159779615
+ERCO,snaive,0,one width,14,0.8429752066115702
+ERCO,snaive,0,one width,15,0.8429752066115702
+ERCO,snaive,0,one width,16,0.8429752066115702
+ERCO,snaive,0,one width,17,0.8402203856749312
+ERCO,snaive,0,one width,18,0.8567493112947658
+ERCO,snaive,0,one width,19,0.8622589531680441
+ERCO,snaive,0,one width,20,0.8898071625344353
+ERCO,snaive,0,one width,21,0.9228650137741047
+ERCO,snaive,0,one width,22,0.928374655647383
+ERCO,snaive,0,one width,23,0.9393939393939394
+ERCO,snaive,0,width per hour,0,0.931129476584022
+ERCO,snaive,0,width per hour,1,0.945054945054945
+ERCO,snaive,0,width per hour,2,0.9530386740331491
+ERCO,snaive,0,width per hour,3,0.9476584022038568
+ERCO,snaive,0,width per hour,4,0.9421487603305785
+ERCO,snaive,0,width per hour,5,0.9504132231404959
+ERCO,snaive,0,width per hour,6,0.9338842975206612
+ERCO,snaive,0,width per hour,7,0.9366391184573003
+ERCO,snaive,0,width per hour,8,0.9476584022038568
+ERCO,snaive,0,width per hour,9,0.9449035812672176
+ERCO,snaive,0,width per hour,10,0.9504132231404959
+ERCO,snaive,0,width per hour,11,0.9090909090909091
+ERCO,snaive,0,width per hour,12,0.8980716253443526
+ERCO,snaive,0,width per hour,13,0.8815426997245179
+ERCO,snaive,0,width per hour,14,0.8815426997245179
+ERCO,snaive,0,width per hour,15,0.8732782369146006
+ERCO,snaive,0,width per hour,16,0.859504132231405
+ERCO,snaive,0,width per hour,17,0.859504132231405
+ERCO,snaive,0,width per hour,18,0.8787878787878788
+ERCO,snaive,0,width per hour,19,0.8980716253443526
+ERCO,snaive,0,width per hour,20,0.9256198347107438
+ERCO,snaive,0,width per hour,21,0.9228650137741047
+ERCO,snaive,0,width per hour,22,0.9256198347107438
+ERCO,snaive,0,width per hour,23,0.9256198347107438
+ERCO,gbm,0,one width,0,0.9256198347107438
+ERCO,gbm,0,one width,1,0.9313186813186813
+ERCO,gbm,0,one width,2,0.930939226519337
+ERCO,gbm,0,one width,3,0.931129476584022
+ERCO,gbm,0,one width,4,0.9228650137741047
+ERCO,gbm,0,one width,5,0.928374655647383
+ERCO,gbm,0,one width,6,0.9173553719008265
+ERCO,gbm,0,one width,7,0.90633608815427
+ERCO,gbm,0,one width,8,0.9173553719008265
+ERCO,gbm,0,one width,9,0.9366391184573003
+ERCO,gbm,0,one width,10,0.9256198347107438
+ERCO,gbm,0,one width,11,0.90633608815427
+ERCO,gbm,0,one width,12,0.9008264462809917
+ERCO,gbm,0,one width,13,0.8539944903581267
+ERCO,gbm,0,one width,14,0.837465564738292
+ERCO,gbm,0,one width,15,0.8071625344352618
+ERCO,gbm,0,one width,16,0.8044077134986226
+ERCO,gbm,0,one width,17,0.7988980716253443
+ERCO,gbm,0,one width,18,0.8044077134986226
+ERCO,gbm,0,one width,19,0.8457300275482094
+ERCO,gbm,0,one width,20,0.8870523415977961
+ERCO,gbm,0,one width,21,0.8898071625344353
+ERCO,gbm,0,one width,22,0.9146005509641874
+ERCO,gbm,0,one width,23,0.9228650137741047
+ERCO,gbm,0,width per hour,0,0.90633608815427
+ERCO,gbm,0,width per hour,1,0.9010989010989011
+ERCO,gbm,0,width per hour,2,0.9033149171270718
+ERCO,gbm,0,width per hour,3,0.9090909090909091
+ERCO,gbm,0,width per hour,4,0.9008264462809917
+ERCO,gbm,0,width per hour,5,0.90633608815427
+ERCO,gbm,0,width per hour,6,0.9146005509641874
+ERCO,gbm,0,width per hour,7,0.9090909090909091
+ERCO,gbm,0,width per hour,8,0.9008264462809917
+ERCO,gbm,0,width per hour,9,0.8980716253443526
+ERCO,gbm,0,width per hour,10,0.8925619834710744
+ERCO,gbm,0,width per hour,11,0.8925619834710744
+ERCO,gbm,0,width per hour,12,0.9035812672176309
+ERCO,gbm,0,width per hour,13,0.8925619834710744
+ERCO,gbm,0,width per hour,14,0.8953168044077136
+ERCO,gbm,0,width per hour,15,0.8898071625344353
+ERCO,gbm,0,width per hour,16,0.8760330578512396
+ERCO,gbm,0,width per hour,17,0.8622589531680441
+ERCO,gbm,0,width per hour,18,0.8622589531680441
+ERCO,gbm,0,width per hour,19,0.8870523415977961
+ERCO,gbm,0,width per hour,20,0.8925619834710744
+ERCO,gbm,0,width per hour,21,0.8842975206611571
+ERCO,gbm,0,width per hour,22,0.8925619834710744
+ERCO,gbm,0,width per hour,23,0.9035812672176309
+ERCO,gbm,1,one width,0,0.9201101928374655
+ERCO,gbm,1,one width,1,0.9230769230769231
+ERCO,gbm,1,one width,2,0.9281767955801105
+ERCO,gbm,1,one width,3,0.9338842975206612
+ERCO,gbm,1,one width,4,0.9228650137741047
+ERCO,gbm,1,one width,5,0.9256198347107438
+ERCO,gbm,1,one width,6,0.9201101928374655
+ERCO,gbm,1,one width,7,0.9118457300275482
+ERCO,gbm,1,one width,8,0.9090909090909091
+ERCO,gbm,1,one width,9,0.9421487603305785
+ERCO,gbm,1,one width,10,0.931129476584022
+ERCO,gbm,1,one width,11,0.9118457300275482
+ERCO,gbm,1,one width,12,0.8980716253443526
+ERCO,gbm,1,one width,13,0.8732782369146006
+ERCO,gbm,1,one width,14,0.837465564738292
+ERCO,gbm,1,one width,15,0.8126721763085399
+ERCO,gbm,1,one width,16,0.7961432506887053
+ERCO,gbm,1,one width,17,0.8016528925619835
+ERCO,gbm,1,one width,18,0.8209366391184573
+ERCO,gbm,1,one width,19,0.8539944903581267
+ERCO,gbm,1,one width,20,0.8760330578512396
+ERCO,gbm,1,one width,21,0.8870523415977961
+ERCO,gbm,1,one width,22,0.9090909090909091
+ERCO,gbm,1,one width,23,0.9146005509641874
+ERCO,gbm,1,width per hour,0,0.9035812672176309
+ERCO,gbm,1,width per hour,1,0.8928571428571429
+ERCO,gbm,1,width per hour,2,0.9033149171270718
+ERCO,gbm,1,width per hour,3,0.90633608815427
+ERCO,gbm,1,width per hour,4,0.9008264462809917
+ERCO,gbm,1,width per hour,5,0.9146005509641874
+ERCO,gbm,1,width per hour,6,0.90633608815427
+ERCO,gbm,1,width per hour,7,0.90633608815427
+ERCO,gbm,1,width per hour,8,0.8953168044077136
+ERCO,gbm,1,width per hour,9,0.8870523415977961
+ERCO,gbm,1,width per hour,10,0.8925619834710744
+ERCO,gbm,1,width per hour,11,0.8980716253443526
+ERCO,gbm,1,width per hour,12,0.9008264462809917
+ERCO,gbm,1,width per hour,13,0.8953168044077136
+ERCO,gbm,1,width per hour,14,0.9008264462809917
+ERCO,gbm,1,width per hour,15,0.8898071625344353
+ERCO,gbm,1,width per hour,16,0.8787878787878788
+ERCO,gbm,1,width per hour,17,0.8787878787878788
+ERCO,gbm,1,width per hour,18,0.8650137741046832
+ERCO,gbm,1,width per hour,19,0.8980716253443526
+ERCO,gbm,1,width per hour,20,0.8870523415977961
+ERCO,gbm,1,width per hour,21,0.8898071625344353
+ERCO,gbm,1,width per hour,22,0.8980716253443526
+ERCO,gbm,1,width per hour,23,0.8925619834710744
+ERCO,gbm,2,one width,0,0.931129476584022
+ERCO,gbm,2,one width,1,0.9285714285714286
+ERCO,gbm,2,one width,2,0.9281767955801105
+ERCO,gbm,2,one width,3,0.928374655647383
+ERCO,gbm,2,one width,4,0.928374655647383
+ERCO,gbm,2,one width,5,0.9228650137741047
+ERCO,gbm,2,one width,6,0.9118457300275482
+ERCO,gbm,2,one width,7,0.90633608815427
+ERCO,gbm,2,one width,8,0.9146005509641874
+ERCO,gbm,2,one width,9,0.9393939393939394
+ERCO,gbm,2,one width,10,0.931129476584022
+ERCO,gbm,2,one width,11,0.9146005509641874
+ERCO,gbm,2,one width,12,0.8980716253443526
+ERCO,gbm,2,one width,13,0.859504132231405
+ERCO,gbm,2,one width,14,0.8429752066115702
+ERCO,gbm,2,one width,15,0.8154269972451791
+ERCO,gbm,2,one width,16,0.8044077134986226
+ERCO,gbm,2,one width,17,0.8071625344352618
+ERCO,gbm,2,one width,18,0.8099173553719008
+ERCO,gbm,2,one width,19,0.8402203856749312
+ERCO,gbm,2,one width,20,0.8732782369146006
+ERCO,gbm,2,one width,21,0.8842975206611571
+ERCO,gbm,2,one width,22,0.9118457300275482
+ERCO,gbm,2,one width,23,0.9201101928374655
+ERCO,gbm,2,width per hour,0,0.9035812672176309
+ERCO,gbm,2,width per hour,1,0.9038461538461539
+ERCO,gbm,2,width per hour,2,0.9005524861878453
+ERCO,gbm,2,width per hour,3,0.9035812672176309
+ERCO,gbm,2,width per hour,4,0.90633608815427
+ERCO,gbm,2,width per hour,5,0.9118457300275482
+ERCO,gbm,2,width per hour,6,0.90633608815427
+ERCO,gbm,2,width per hour,7,0.8980716253443526
+ERCO,gbm,2,width per hour,8,0.9008264462809917
+ERCO,gbm,2,width per hour,9,0.8925619834710744
+ERCO,gbm,2,width per hour,10,0.8953168044077136
+ERCO,gbm,2,width per hour,11,0.8980716253443526
+ERCO,gbm,2,width per hour,12,0.9090909090909091
+ERCO,gbm,2,width per hour,13,0.9008264462809917
+ERCO,gbm,2,width per hour,14,0.8980716253443526
+ERCO,gbm,2,width per hour,15,0.9008264462809917
+ERCO,gbm,2,width per hour,16,0.8815426997245179
+ERCO,gbm,2,width per hour,17,0.8732782369146006
+ERCO,gbm,2,width per hour,18,0.8567493112947658
+ERCO,gbm,2,width per hour,19,0.8842975206611571
+ERCO,gbm,2,width per hour,20,0.8953168044077136
+ERCO,gbm,2,width per hour,21,0.8705234159779615
+ERCO,gbm,2,width per hour,22,0.90633608815427
+ERCO,gbm,2,width per hour,23,0.9035812672176309
+ERCO,gbm,3,one width,0,0.9256198347107438
+ERCO,gbm,3,one width,1,0.9313186813186813
+ERCO,gbm,3,one width,2,0.930939226519337
+ERCO,gbm,3,one width,3,0.928374655647383
+ERCO,gbm,3,one width,4,0.9256198347107438
+ERCO,gbm,3,one width,5,0.931129476584022
+ERCO,gbm,3,one width,6,0.9173553719008265
+ERCO,gbm,3,one width,7,0.9090909090909091
+ERCO,gbm,3,one width,8,0.9146005509641874
+ERCO,gbm,3,one width,9,0.9393939393939394
+ERCO,gbm,3,one width,10,0.931129476584022
+ERCO,gbm,3,one width,11,0.9090909090909091
+ERCO,gbm,3,one width,12,0.8953168044077136
+ERCO,gbm,3,one width,13,0.859504132231405
+ERCO,gbm,3,one width,14,0.837465564738292
+ERCO,gbm,3,one width,15,0.8099173553719008
+ERCO,gbm,3,one width,16,0.8044077134986226
+ERCO,gbm,3,one width,17,0.8099173553719008
+ERCO,gbm,3,one width,18,0.8181818181818182
+ERCO,gbm,3,one width,19,0.8484848484848485
+ERCO,gbm,3,one width,20,0.8760330578512396
+ERCO,gbm,3,one width,21,0.8870523415977961
+ERCO,gbm,3,one width,22,0.90633608815427
+ERCO,gbm,3,one width,23,0.9173553719008265
+ERCO,gbm,3,width per hour,0,0.9118457300275482
+ERCO,gbm,3,width per hour,1,0.9010989010989011
+ERCO,gbm,3,width per hour,2,0.9033149171270718
+ERCO,gbm,3,width per hour,3,0.9090909090909091
+ERCO,gbm,3,width per hour,4,0.90633608815427
+ERCO,gbm,3,width per hour,5,0.9118457300275482
+ERCO,gbm,3,width per hour,6,0.9008264462809917
+ERCO,gbm,3,width per hour,7,0.9090909090909091
+ERCO,gbm,3,width per hour,8,0.9008264462809917
+ERCO,gbm,3,width per hour,9,0.8787878787878788
+ERCO,gbm,3,width per hour,10,0.8898071625344353
+ERCO,gbm,3,width per hour,11,0.8898071625344353
+ERCO,gbm,3,width per hour,12,0.90633608815427
+ERCO,gbm,3,width per hour,13,0.8870523415977961
+ERCO,gbm,3,width per hour,14,0.90633608815427
+ERCO,gbm,3,width per hour,15,0.8925619834710744
+ERCO,gbm,3,width per hour,16,0.8732782369146006
+ERCO,gbm,3,width per hour,17,0.8622589531680441
+ERCO,gbm,3,width per hour,18,0.8650137741046832
+ERCO,gbm,3,width per hour,19,0.8787878787878788
+ERCO,gbm,3,width per hour,20,0.8925619834710744
+ERCO,gbm,3,width per hour,21,0.8842975206611571
+ERCO,gbm,3,width per hour,22,0.8870523415977961
+ERCO,gbm,3,width per hour,23,0.9008264462809917
+ERCO,gbm,4,one width,0,0.9228650137741047
+ERCO,gbm,4,one width,1,0.9230769230769231
+ERCO,gbm,4,one width,2,0.9281767955801105
+ERCO,gbm,4,one width,3,0.9256198347107438
+ERCO,gbm,4,one width,4,0.928374655647383
+ERCO,gbm,4,one width,5,0.9173553719008265
+ERCO,gbm,4,one width,6,0.9146005509641874
+ERCO,gbm,4,one width,7,0.9090909090909091
+ERCO,gbm,4,one width,8,0.9118457300275482
+ERCO,gbm,4,one width,9,0.9449035812672176
+ERCO,gbm,4,one width,10,0.9228650137741047
+ERCO,gbm,4,one width,11,0.9035812672176309
+ERCO,gbm,4,one width,12,0.8980716253443526
+ERCO,gbm,4,one width,13,0.8567493112947658
+ERCO,gbm,4,one width,14,0.8292011019283747
+ERCO,gbm,4,one width,15,0.8099173553719008
+ERCO,gbm,4,one width,16,0.7961432506887053
+ERCO,gbm,4,one width,17,0.7933884297520661
+ERCO,gbm,4,one width,18,0.8126721763085399
+ERCO,gbm,4,one width,19,0.8512396694214877
+ERCO,gbm,4,one width,20,0.8760330578512396
+ERCO,gbm,4,one width,21,0.8870523415977961
+ERCO,gbm,4,one width,22,0.90633608815427
+ERCO,gbm,4,one width,23,0.9146005509641874
+ERCO,gbm,4,width per hour,0,0.9008264462809917
+ERCO,gbm,4,width per hour,1,0.8873626373626373
+ERCO,gbm,4,width per hour,2,0.9005524861878453
+ERCO,gbm,4,width per hour,3,0.9008264462809917
+ERCO,gbm,4,width per hour,4,0.8980716253443526
+ERCO,gbm,4,width per hour,5,0.9035812672176309
+ERCO,gbm,4,width per hour,6,0.90633608815427
+ERCO,gbm,4,width per hour,7,0.90633608815427
+ERCO,gbm,4,width per hour,8,0.8925619834710744
+ERCO,gbm,4,width per hour,9,0.8760330578512396
+ERCO,gbm,4,width per hour,10,0.8925619834710744
+ERCO,gbm,4,width per hour,11,0.8898071625344353
+ERCO,gbm,4,width per hour,12,0.90633608815427
+ERCO,gbm,4,width per hour,13,0.8953168044077136
+ERCO,gbm,4,width per hour,14,0.8898071625344353
+ERCO,gbm,4,width per hour,15,0.8925619834710744
+ERCO,gbm,4,width per hour,16,0.8787878787878788
+ERCO,gbm,4,width per hour,17,0.8512396694214877
+ERCO,gbm,4,width per hour,18,0.8622589531680441
+ERCO,gbm,4,width per hour,19,0.8898071625344353
+ERCO,gbm,4,width per hour,20,0.8870523415977961
+ERCO,gbm,4,width per hour,21,0.8842975206611571
+ERCO,gbm,4,width per hour,22,0.8898071625344353
+ERCO,gbm,4,width per hour,23,0.8953168044077136
+ERCO,hybrid,0,one width,0,0.9366391184573003
+ERCO,hybrid,0,one width,1,0.9395604395604396
+ERCO,hybrid,0,one width,2,0.9392265193370166
+ERCO,hybrid,0,one width,3,0.9449035812672176
+ERCO,hybrid,0,one width,4,0.9421487603305785
+ERCO,hybrid,0,one width,5,0.928374655647383
+ERCO,hybrid,0,one width,6,0.9146005509641874
+ERCO,hybrid,0,one width,7,0.8953168044077136
+ERCO,hybrid,0,one width,8,0.9228650137741047
+ERCO,hybrid,0,one width,9,0.9338842975206612
+ERCO,hybrid,0,one width,10,0.9504132231404959
+ERCO,hybrid,0,one width,11,0.9393939393939394
+ERCO,hybrid,0,one width,12,0.9201101928374655
+ERCO,hybrid,0,one width,13,0.9035812672176309
+ERCO,hybrid,0,one width,14,0.8815426997245179
+ERCO,hybrid,0,one width,15,0.8567493112947658
+ERCO,hybrid,0,one width,16,0.859504132231405
+ERCO,hybrid,0,one width,17,0.8567493112947658
+ERCO,hybrid,0,one width,18,0.8484848484848485
+ERCO,hybrid,0,one width,19,0.8842975206611571
+ERCO,hybrid,0,one width,20,0.9008264462809917
+ERCO,hybrid,0,one width,21,0.9035812672176309
+ERCO,hybrid,0,one width,22,0.9201101928374655
+ERCO,hybrid,0,one width,23,0.9366391184573003
+ERCO,hybrid,0,width per hour,0,0.9035812672176309
+ERCO,hybrid,0,width per hour,1,0.9065934065934066
+ERCO,hybrid,0,width per hour,2,0.9005524861878453
+ERCO,hybrid,0,width per hour,3,0.8980716253443526
+ERCO,hybrid,0,width per hour,4,0.8953168044077136
+ERCO,hybrid,0,width per hour,5,0.8953168044077136
+ERCO,hybrid,0,width per hour,6,0.9035812672176309
+ERCO,hybrid,0,width per hour,7,0.9118457300275482
+ERCO,hybrid,0,width per hour,8,0.8953168044077136
+ERCO,hybrid,0,width per hour,9,0.9118457300275482
+ERCO,hybrid,0,width per hour,10,0.9173553719008265
+ERCO,hybrid,0,width per hour,11,0.9146005509641874
+ERCO,hybrid,0,width per hour,12,0.9256198347107438
+ERCO,hybrid,0,width per hour,13,0.931129476584022
+ERCO,hybrid,0,width per hour,14,0.9173553719008265
+ERCO,hybrid,0,width per hour,15,0.9035812672176309
+ERCO,hybrid,0,width per hour,16,0.8980716253443526
+ERCO,hybrid,0,width per hour,17,0.8925619834710744
+ERCO,hybrid,0,width per hour,18,0.8787878787878788
+ERCO,hybrid,0,width per hour,19,0.8980716253443526
+ERCO,hybrid,0,width per hour,20,0.9173553719008265
+ERCO,hybrid,0,width per hour,21,0.9008264462809917
+ERCO,hybrid,0,width per hour,22,0.9118457300275482
+ERCO,hybrid,0,width per hour,23,0.9035812672176309
+ERCO,hybrid,1,one width,0,0.9256198347107438
+ERCO,hybrid,1,one width,1,0.9313186813186813
+ERCO,hybrid,1,one width,2,0.9392265193370166
+ERCO,hybrid,1,one width,3,0.9393939393939394
+ERCO,hybrid,1,one width,4,0.9366391184573003
+ERCO,hybrid,1,one width,5,0.9228650137741047
+ERCO,hybrid,1,one width,6,0.8980716253443526
+ERCO,hybrid,1,one width,7,0.8815426997245179
+ERCO,hybrid,1,one width,8,0.9173553719008265
+ERCO,hybrid,1,one width,9,0.9366391184573003
+ERCO,hybrid,1,one width,10,0.9421487603305785
+ERCO,hybrid,1,one width,11,0.9476584022038568
+ERCO,hybrid,1,one width,12,0.9201101928374655
+ERCO,hybrid,1,one width,13,0.8980716253443526
+ERCO,hybrid,1,one width,14,0.8760330578512396
+ERCO,hybrid,1,one width,15,0.8512396694214877
+ERCO,hybrid,1,one width,16,0.8484848484848485
+ERCO,hybrid,1,one width,17,0.8512396694214877
+ERCO,hybrid,1,one width,18,0.8622589531680441
+ERCO,hybrid,1,one width,19,0.8677685950413223
+ERCO,hybrid,1,one width,20,0.8842975206611571
+ERCO,hybrid,1,one width,21,0.8953168044077136
+ERCO,hybrid,1,one width,22,0.8980716253443526
+ERCO,hybrid,1,one width,23,0.90633608815427
+ERCO,hybrid,1,width per hour,0,0.9035812672176309
+ERCO,hybrid,1,width per hour,1,0.9065934065934066
+ERCO,hybrid,1,width per hour,2,0.9005524861878453
+ERCO,hybrid,1,width per hour,3,0.9090909090909091
+ERCO,hybrid,1,width per hour,4,0.9146005509641874
+ERCO,hybrid,1,width per hour,5,0.9090909090909091
+ERCO,hybrid,1,width per hour,6,0.9146005509641874
+ERCO,hybrid,1,width per hour,7,0.8925619834710744
+ERCO,hybrid,1,width per hour,8,0.8815426997245179
+ERCO,hybrid,1,width per hour,9,0.90633608815427
+ERCO,hybrid,1,width per hour,10,0.9118457300275482
+ERCO,hybrid,1,width per hour,11,0.9201101928374655
+ERCO,hybrid,1,width per hour,12,0.9256198347107438
+ERCO,hybrid,1,width per hour,13,0.9256198347107438
+ERCO,hybrid,1,width per hour,14,0.9090909090909091
+ERCO,hybrid,1,width per hour,15,0.90633608815427
+ERCO,hybrid,1,width per hour,16,0.8732782369146006
+ERCO,hybrid,1,width per hour,17,0.8650137741046832
+ERCO,hybrid,1,width per hour,18,0.8842975206611571
+ERCO,hybrid,1,width per hour,19,0.8980716253443526
+ERCO,hybrid,1,width per hour,20,0.931129476584022
+ERCO,hybrid,1,width per hour,21,0.9146005509641874
+ERCO,hybrid,1,width per hour,22,0.90633608815427
+ERCO,hybrid,1,width per hour,23,0.9035812672176309
+ERCO,hybrid,2,one width,0,0.931129476584022
+ERCO,hybrid,2,one width,1,0.9340659340659341
+ERCO,hybrid,2,one width,2,0.9447513812154696
+ERCO,hybrid,2,one width,3,0.9449035812672176
+ERCO,hybrid,2,one width,4,0.9393939393939394
+ERCO,hybrid,2,one width,5,0.928374655647383
+ERCO,hybrid,2,one width,6,0.9146005509641874
+ERCO,hybrid,2,one width,7,0.8898071625344353
+ERCO,hybrid,2,one width,8,0.928374655647383
+ERCO,hybrid,2,one width,9,0.9504132231404959
+ERCO,hybrid,2,one width,10,0.9586776859504132
+ERCO,hybrid,2,one width,11,0.953168044077135
+ERCO,hybrid,2,one width,12,0.9256198347107438
+ERCO,hybrid,2,one width,13,0.9035812672176309
+ERCO,hybrid,2,one width,14,0.8567493112947658
+ERCO,hybrid,2,one width,15,0.8319559228650137
+ERCO,hybrid,2,one width,16,0.8236914600550964
+ERCO,hybrid,2,one width,17,0.8236914600550964
+ERCO,hybrid,2,one width,18,0.837465564738292
+ERCO,hybrid,2,one width,19,0.8567493112947658
+ERCO,hybrid,2,one width,20,0.8980716253443526
+ERCO,hybrid,2,one width,21,0.9173553719008265
+ERCO,hybrid,2,one width,22,0.9338842975206612
+ERCO,hybrid,2,one width,23,0.9449035812672176
+ERCO,hybrid,2,width per hour,0,0.9228650137741047
+ERCO,hybrid,2,width per hour,1,0.9120879120879121
+ERCO,hybrid,2,width per hour,2,0.919889502762431
+ERCO,hybrid,2,width per hour,3,0.9201101928374655
+ERCO,hybrid,2,width per hour,4,0.9256198347107438
+ERCO,hybrid,2,width per hour,5,0.90633608815427
+ERCO,hybrid,2,width per hour,6,0.8980716253443526
+ERCO,hybrid,2,width per hour,7,0.8815426997245179
+ERCO,hybrid,2,width per hour,8,0.8787878787878788
+ERCO,hybrid,2,width per hour,9,0.8870523415977961
+ERCO,hybrid,2,width per hour,10,0.9146005509641874
+ERCO,hybrid,2,width per hour,11,0.9228650137741047
+ERCO,hybrid,2,width per hour,12,0.9338842975206612
+ERCO,hybrid,2,width per hour,13,0.928374655647383
+ERCO,hybrid,2,width per hour,14,0.90633608815427
+ERCO,hybrid,2,width per hour,15,0.8760330578512396
+ERCO,hybrid,2,width per hour,16,0.8567493112947658
+ERCO,hybrid,2,width per hour,17,0.8787878787878788
+ERCO,hybrid,2,width per hour,18,0.8732782369146006
+ERCO,hybrid,2,width per hour,19,0.8980716253443526
+ERCO,hybrid,2,width per hour,20,0.9118457300275482
+ERCO,hybrid,2,width per hour,21,0.9201101928374655
+ERCO,hybrid,2,width per hour,22,0.90633608815427
+ERCO,hybrid,2,width per hour,23,0.9035812672176309
+ERCO,hybrid,3,one width,0,0.928374655647383
+ERCO,hybrid,3,one width,1,0.9395604395604396
+ERCO,hybrid,3,one width,2,0.9281767955801105
+ERCO,hybrid,3,one width,3,0.931129476584022
+ERCO,hybrid,3,one width,4,0.9228650137741047
+ERCO,hybrid,3,one width,5,0.9146005509641874
+ERCO,hybrid,3,one width,6,0.9146005509641874
+ERCO,hybrid,3,one width,7,0.9090909090909091
+ERCO,hybrid,3,one width,8,0.90633608815427
+ERCO,hybrid,3,one width,9,0.928374655647383
+ERCO,hybrid,3,one width,10,0.9449035812672176
+ERCO,hybrid,3,one width,11,0.928374655647383
+ERCO,hybrid,3,one width,12,0.9008264462809917
+ERCO,hybrid,3,one width,13,0.8842975206611571
+ERCO,hybrid,3,one width,14,0.8622589531680441
+ERCO,hybrid,3,one width,15,0.8539944903581267
+ERCO,hybrid,3,one width,16,0.8402203856749312
+ERCO,hybrid,3,one width,17,0.8457300275482094
+ERCO,hybrid,3,one width,18,0.8457300275482094
+ERCO,hybrid,3,one width,19,0.8760330578512396
+ERCO,hybrid,3,one width,20,0.8898071625344353
+ERCO,hybrid,3,one width,21,0.8925619834710744
+ERCO,hybrid,3,one width,22,0.9035812672176309
+ERCO,hybrid,3,one width,23,0.9035812672176309
+ERCO,hybrid,3,width per hour,0,0.9146005509641874
+ERCO,hybrid,3,width per hour,1,0.9093406593406593
+ERCO,hybrid,3,width per hour,2,0.8922651933701657
+ERCO,hybrid,3,width per hour,3,0.8870523415977961
+ERCO,hybrid,3,width per hour,4,0.8898071625344353
+ERCO,hybrid,3,width per hour,5,0.8953168044077136
+ERCO,hybrid,3,width per hour,6,0.8953168044077136
+ERCO,hybrid,3,width per hour,7,0.8980716253443526
+ERCO,hybrid,3,width per hour,8,0.8898071625344353
+ERCO,hybrid,3,width per hour,9,0.9035812672176309
+ERCO,hybrid,3,width per hour,10,0.8980716253443526
+ERCO,hybrid,3,width per hour,11,0.9090909090909091
+ERCO,hybrid,3,width per hour,12,0.9173553719008265
+ERCO,hybrid,3,width per hour,13,0.90633608815427
+ERCO,hybrid,3,width per hour,14,0.9008264462809917
+ERCO,hybrid,3,width per hour,15,0.8953168044077136
+ERCO,hybrid,3,width per hour,16,0.8925619834710744
+ERCO,hybrid,3,width per hour,17,0.9008264462809917
+ERCO,hybrid,3,width per hour,18,0.8925619834710744
+ERCO,hybrid,3,width per hour,19,0.9008264462809917
+ERCO,hybrid,3,width per hour,20,0.9035812672176309
+ERCO,hybrid,3,width per hour,21,0.8925619834710744
+ERCO,hybrid,3,width per hour,22,0.8953168044077136
+ERCO,hybrid,3,width per hour,23,0.8925619834710744
+ERCO,hybrid,4,one width,0,0.9421487603305785
+ERCO,hybrid,4,one width,1,0.9395604395604396
+ERCO,hybrid,4,one width,2,0.9392265193370166
+ERCO,hybrid,4,one width,3,0.9393939393939394
+ERCO,hybrid,4,one width,4,0.9393939393939394
+ERCO,hybrid,4,one width,5,0.9366391184573003
+ERCO,hybrid,4,one width,6,0.9090909090909091
+ERCO,hybrid,4,one width,7,0.8953168044077136
+ERCO,hybrid,4,one width,8,0.9173553719008265
+ERCO,hybrid,4,one width,9,0.9393939393939394
+ERCO,hybrid,4,one width,10,0.9476584022038568
+ERCO,hybrid,4,one width,11,0.9393939393939394
+ERCO,hybrid,4,one width,12,0.8925619834710744
+ERCO,hybrid,4,one width,13,0.8622589531680441
+ERCO,hybrid,4,one width,14,0.8512396694214877
+ERCO,hybrid,4,one width,15,0.8264462809917356
+ERCO,hybrid,4,one width,16,0.8209366391184573
+ERCO,hybrid,4,one width,17,0.8209366391184573
+ERCO,hybrid,4,one width,18,0.8292011019283747
+ERCO,hybrid,4,one width,19,0.8705234159779615
+ERCO,hybrid,4,one width,20,0.8925619834710744
+ERCO,hybrid,4,one width,21,0.90633608815427
+ERCO,hybrid,4,one width,22,0.90633608815427
+ERCO,hybrid,4,one width,23,0.9173553719008265
+ERCO,hybrid,4,width per hour,0,0.8760330578512396
+ERCO,hybrid,4,width per hour,1,0.8983516483516484
+ERCO,hybrid,4,width per hour,2,0.8895027624309392
+ERCO,hybrid,4,width per hour,3,0.8870523415977961
+ERCO,hybrid,4,width per hour,4,0.9256198347107438
+ERCO,hybrid,4,width per hour,5,0.9146005509641874
+ERCO,hybrid,4,width per hour,6,0.90633608815427
+ERCO,hybrid,4,width per hour,7,0.9090909090909091
+ERCO,hybrid,4,width per hour,8,0.8953168044077136
+ERCO,hybrid,4,width per hour,9,0.9090909090909091
+ERCO,hybrid,4,width per hour,10,0.90633608815427
+ERCO,hybrid,4,width per hour,11,0.9201101928374655
+ERCO,hybrid,4,width per hour,12,0.9228650137741047
+ERCO,hybrid,4,width per hour,13,0.9008264462809917
+ERCO,hybrid,4,width per hour,14,0.8925619834710744
+ERCO,hybrid,4,width per hour,15,0.8898071625344353
+ERCO,hybrid,4,width per hour,16,0.8898071625344353
+ERCO,hybrid,4,width per hour,17,0.8705234159779615
+ERCO,hybrid,4,width per hour,18,0.8622589531680441
+ERCO,hybrid,4,width per hour,19,0.8705234159779615
+ERCO,hybrid,4,width per hour,20,0.90633608815427
+ERCO,hybrid,4,width per hour,21,0.90633608815427
+ERCO,hybrid,4,width per hour,22,0.8953168044077136
+ERCO,hybrid,4,width per hour,23,0.8870523415977961
+ERCO,lstm,0,one width,0,0.928374655647383
+ERCO,lstm,0,one width,1,0.9368131868131868
+ERCO,lstm,0,one width,2,0.9337016574585635
+ERCO,lstm,0,one width,3,0.9421487603305785
+ERCO,lstm,0,one width,4,0.9393939393939394
+ERCO,lstm,0,one width,5,0.928374655647383
+ERCO,lstm,0,one width,6,0.9035812672176309
+ERCO,lstm,0,one width,7,0.8925619834710744
+ERCO,lstm,0,one width,8,0.9201101928374655
+ERCO,lstm,0,one width,9,0.9338842975206612
+ERCO,lstm,0,one width,10,0.9476584022038568
+ERCO,lstm,0,one width,11,0.931129476584022
+ERCO,lstm,0,one width,12,0.9118457300275482
+ERCO,lstm,0,one width,13,0.8842975206611571
+ERCO,lstm,0,one width,14,0.8677685950413223
+ERCO,lstm,0,one width,15,0.8539944903581267
+ERCO,lstm,0,one width,16,0.8319559228650137
+ERCO,lstm,0,one width,17,0.8347107438016529
+ERCO,lstm,0,one width,18,0.8236914600550964
+ERCO,lstm,0,one width,19,0.8622589531680441
+ERCO,lstm,0,one width,20,0.8925619834710744
+ERCO,lstm,0,one width,21,0.9008264462809917
+ERCO,lstm,0,one width,22,0.90633608815427
+ERCO,lstm,0,one width,23,0.9090909090909091
+ERCO,lstm,0,width per hour,0,0.9118457300275482
+ERCO,lstm,0,width per hour,1,0.9065934065934066
+ERCO,lstm,0,width per hour,2,0.9060773480662984
+ERCO,lstm,0,width per hour,3,0.9228650137741047
+ERCO,lstm,0,width per hour,4,0.9173553719008265
+ERCO,lstm,0,width per hour,5,0.9035812672176309
+ERCO,lstm,0,width per hour,6,0.8925619834710744
+ERCO,lstm,0,width per hour,7,0.8953168044077136
+ERCO,lstm,0,width per hour,8,0.8842975206611571
+ERCO,lstm,0,width per hour,9,0.9118457300275482
+ERCO,lstm,0,width per hour,10,0.9173553719008265
+ERCO,lstm,0,width per hour,11,0.9256198347107438
+ERCO,lstm,0,width per hour,12,0.9146005509641874
+ERCO,lstm,0,width per hour,13,0.9146005509641874
+ERCO,lstm,0,width per hour,14,0.9035812672176309
+ERCO,lstm,0,width per hour,15,0.9008264462809917
+ERCO,lstm,0,width per hour,16,0.9035812672176309
+ERCO,lstm,0,width per hour,17,0.8842975206611571
+ERCO,lstm,0,width per hour,18,0.8953168044077136
+ERCO,lstm,0,width per hour,19,0.8953168044077136
+ERCO,lstm,0,width per hour,20,0.9201101928374655
+ERCO,lstm,0,width per hour,21,0.9035812672176309
+ERCO,lstm,0,width per hour,22,0.9008264462809917
+ERCO,lstm,0,width per hour,23,0.90633608815427
+ERCO,lstm,1,one width,0,0.931129476584022
+ERCO,lstm,1,one width,1,0.9340659340659341
+ERCO,lstm,1,one width,2,0.9337016574585635
+ERCO,lstm,1,one width,3,0.9449035812672176
+ERCO,lstm,1,one width,4,0.9366391184573003
+ERCO,lstm,1,one width,5,0.928374655647383
+ERCO,lstm,1,one width,6,0.90633608815427
+ERCO,lstm,1,one width,7,0.8953168044077136
+ERCO,lstm,1,one width,8,0.9228650137741047
+ERCO,lstm,1,one width,9,0.9421487603305785
+ERCO,lstm,1,one width,10,0.9449035812672176
+ERCO,lstm,1,one width,11,0.931129476584022
+ERCO,lstm,1,one width,12,0.90633608815427
+ERCO,lstm,1,one width,13,0.8870523415977961
+ERCO,lstm,1,one width,14,0.8622589531680441
+ERCO,lstm,1,one width,15,0.8512396694214877
+ERCO,lstm,1,one width,16,0.8319559228650137
+ERCO,lstm,1,one width,17,0.837465564738292
+ERCO,lstm,1,one width,18,0.8457300275482094
+ERCO,lstm,1,one width,19,0.8622589531680441
+ERCO,lstm,1,one width,20,0.9008264462809917
+ERCO,lstm,1,one width,21,0.9035812672176309
+ERCO,lstm,1,one width,22,0.90633608815427
+ERCO,lstm,1,one width,23,0.9146005509641874
+ERCO,lstm,1,width per hour,0,0.90633608815427
+ERCO,lstm,1,width per hour,1,0.9065934065934066
+ERCO,lstm,1,width per hour,2,0.9060773480662984
+ERCO,lstm,1,width per hour,3,0.9201101928374655
+ERCO,lstm,1,width per hour,4,0.9118457300275482
+ERCO,lstm,1,width per hour,5,0.9008264462809917
+ERCO,lstm,1,width per hour,6,0.8898071625344353
+ERCO,lstm,1,width per hour,7,0.8953168044077136
+ERCO,lstm,1,width per hour,8,0.8787878787878788
+ERCO,lstm,1,width per hour,9,0.8898071625344353
+ERCO,lstm,1,width per hour,10,0.9146005509641874
+ERCO,lstm,1,width per hour,11,0.9118457300275482
+ERCO,lstm,1,width per hour,12,0.9173553719008265
+ERCO,lstm,1,width per hour,13,0.9173553719008265
+ERCO,lstm,1,width per hour,14,0.9118457300275482
+ERCO,lstm,1,width per hour,15,0.9118457300275482
+ERCO,lstm,1,width per hour,16,0.9008264462809917
+ERCO,lstm,1,width per hour,17,0.8787878787878788
+ERCO,lstm,1,width per hour,18,0.8842975206611571
+ERCO,lstm,1,width per hour,19,0.9090909090909091
+ERCO,lstm,1,width per hour,20,0.9118457300275482
+ERCO,lstm,1,width per hour,21,0.9035812672176309
+ERCO,lstm,1,width per hour,22,0.8980716253443526
+ERCO,lstm,1,width per hour,23,0.9008264462809917
+ERCO,lstm,2,one width,0,0.9338842975206612
+ERCO,lstm,2,one width,1,0.9340659340659341
+ERCO,lstm,2,one width,2,0.9392265193370166
+ERCO,lstm,2,one width,3,0.9449035812672176
+ERCO,lstm,2,one width,4,0.9366391184573003
+ERCO,lstm,2,one width,5,0.9366391184573003
+ERCO,lstm,2,one width,6,0.9035812672176309
+ERCO,lstm,2,one width,7,0.8870523415977961
+ERCO,lstm,2,one width,8,0.9118457300275482
+ERCO,lstm,2,one width,9,0.9393939393939394
+ERCO,lstm,2,one width,10,0.9504132231404959
+ERCO,lstm,2,one width,11,0.9421487603305785
+ERCO,lstm,2,one width,12,0.9201101928374655
+ERCO,lstm,2,one width,13,0.8980716253443526
+ERCO,lstm,2,one width,14,0.8787878787878788
+ERCO,lstm,2,one width,15,0.8567493112947658
+ERCO,lstm,2,one width,16,0.8539944903581267
+ERCO,lstm,2,one width,17,0.8484848484848485
+ERCO,lstm,2,one width,18,0.8402203856749312
+ERCO,lstm,2,one width,19,0.8622589531680441
+ERCO,lstm,2,one width,20,0.8980716253443526
+ERCO,lstm,2,one width,21,0.9008264462809917
+ERCO,lstm,2,one width,22,0.9035812672176309
+ERCO,lstm,2,one width,23,0.90633608815427
+ERCO,lstm,2,width per hour,0,0.9201101928374655
+ERCO,lstm,2,width per hour,1,0.9093406593406593
+ERCO,lstm,2,width per hour,2,0.9005524861878453
+ERCO,lstm,2,width per hour,3,0.9228650137741047
+ERCO,lstm,2,width per hour,4,0.9228650137741047
+ERCO,lstm,2,width per hour,5,0.8980716253443526
+ERCO,lstm,2,width per hour,6,0.9035812672176309
+ERCO,lstm,2,width per hour,7,0.8870523415977961
+ERCO,lstm,2,width per hour,8,0.8815426997245179
+ERCO,lstm,2,width per hour,9,0.8842975206611571
+ERCO,lstm,2,width per hour,10,0.9256198347107438
+ERCO,lstm,2,width per hour,11,0.9256198347107438
+ERCO,lstm,2,width per hour,12,0.9228650137741047
+ERCO,lstm,2,width per hour,13,0.9228650137741047
+ERCO,lstm,2,width per hour,14,0.9146005509641874
+ERCO,lstm,2,width per hour,15,0.90633608815427
+ERCO,lstm,2,width per hour,16,0.90633608815427
+ERCO,lstm,2,width per hour,17,0.8953168044077136
+ERCO,lstm,2,width per hour,18,0.9008264462809917
+ERCO,lstm,2,width per hour,19,0.8925619834710744
+ERCO,lstm,2,width per hour,20,0.9118457300275482
+ERCO,lstm,2,width per hour,21,0.9090909090909091
+ERCO,lstm,2,width per hour,22,0.9035812672176309
+ERCO,lstm,2,width per hour,23,0.90633608815427
+ERCO,lstm,3,one width,0,0.9366391184573003
+ERCO,lstm,3,one width,1,0.9340659340659341
+ERCO,lstm,3,one width,2,0.9447513812154696
+ERCO,lstm,3,one width,3,0.9421487603305785
+ERCO,lstm,3,one width,4,0.9393939393939394
+ERCO,lstm,3,one width,5,0.931129476584022
+ERCO,lstm,3,one width,6,0.8980716253443526
+ERCO,lstm,3,one width,7,0.8898071625344353
+ERCO,lstm,3,one width,8,0.9256198347107438
+ERCO,lstm,3,one width,9,0.9421487603305785
+ERCO,lstm,3,one width,10,0.9476584022038568
+ERCO,lstm,3,one width,11,0.9366391184573003
+ERCO,lstm,3,one width,12,0.9146005509641874
+ERCO,lstm,3,one width,13,0.8925619834710744
+ERCO,lstm,3,one width,14,0.8787878787878788
+ERCO,lstm,3,one width,15,0.8539944903581267
+ERCO,lstm,3,one width,16,0.8402203856749312
+ERCO,lstm,3,one width,17,0.8429752066115702
+ERCO,lstm,3,one width,18,0.8292011019283747
+ERCO,lstm,3,one width,19,0.8567493112947658
+ERCO,lstm,3,one width,20,0.8898071625344353
+ERCO,lstm,3,one width,21,0.9035812672176309
+ERCO,lstm,3,one width,22,0.9008264462809917
+ERCO,lstm,3,one width,23,0.9090909090909091
+ERCO,lstm,3,width per hour,0,0.9228650137741047
+ERCO,lstm,3,width per hour,1,0.9203296703296703
+ERCO,lstm,3,width per hour,2,0.9033149171270718
+ERCO,lstm,3,width per hour,3,0.9090909090909091
+ERCO,lstm,3,width per hour,4,0.9090909090909091
+ERCO,lstm,3,width per hour,5,0.90633608815427
+ERCO,lstm,3,width per hour,6,0.8925619834710744
+ERCO,lstm,3,width per hour,7,0.8898071625344353
+ERCO,lstm,3,width per hour,8,0.8842975206611571
+ERCO,lstm,3,width per hour,9,0.9008264462809917
+ERCO,lstm,3,width per hour,10,0.9201101928374655
+ERCO,lstm,3,width per hour,11,0.9173553719008265
+ERCO,lstm,3,width per hour,12,0.9201101928374655
+ERCO,lstm,3,width per hour,13,0.9118457300275482
+ERCO,lstm,3,width per hour,14,0.9118457300275482
+ERCO,lstm,3,width per hour,15,0.9090909090909091
+ERCO,lstm,3,width per hour,16,0.9035812672176309
+ERCO,lstm,3,width per hour,17,0.8787878787878788
+ERCO,lstm,3,width per hour,18,0.9008264462809917
+ERCO,lstm,3,width per hour,19,0.8898071625344353
+ERCO,lstm,3,width per hour,20,0.9090909090909091
+ERCO,lstm,3,width per hour,21,0.9090909090909091
+ERCO,lstm,3,width per hour,22,0.8953168044077136
+ERCO,lstm,3,width per hour,23,0.9008264462809917
+ERCO,lstm,4,one width,0,0.9338842975206612
+ERCO,lstm,4,one width,1,0.9368131868131868
+ERCO,lstm,4,one width,2,0.93646408839779
+ERCO,lstm,4,one width,3,0.9393939393939394
+ERCO,lstm,4,one width,4,0.9366391184573003
+ERCO,lstm,4,one width,5,0.9338842975206612
+ERCO,lstm,4,one width,6,0.9035812672176309
+ERCO,lstm,4,one width,7,0.8815426997245179
+ERCO,lstm,4,one width,8,0.9228650137741047
+ERCO,lstm,4,one width,9,0.9449035812672176
+ERCO,lstm,4,one width,10,0.9586776859504132
+ERCO,lstm,4,one width,11,0.9421487603305785
+ERCO,lstm,4,one width,12,0.9118457300275482
+ERCO,lstm,4,one width,13,0.8815426997245179
+ERCO,lstm,4,one width,14,0.8760330578512396
+ERCO,lstm,4,one width,15,0.8539944903581267
+ERCO,lstm,4,one width,16,0.837465564738292
+ERCO,lstm,4,one width,17,0.8402203856749312
+ERCO,lstm,4,one width,18,0.8402203856749312
+ERCO,lstm,4,one width,19,0.8677685950413223
+ERCO,lstm,4,one width,20,0.8898071625344353
+ERCO,lstm,4,one width,21,0.8980716253443526
+ERCO,lstm,4,one width,22,0.9035812672176309
+ERCO,lstm,4,one width,23,0.9118457300275482
+ERCO,lstm,4,width per hour,0,0.9118457300275482
+ERCO,lstm,4,width per hour,1,0.9093406593406593
+ERCO,lstm,4,width per hour,2,0.9060773480662984
+ERCO,lstm,4,width per hour,3,0.9118457300275482
+ERCO,lstm,4,width per hour,4,0.90633608815427
+ERCO,lstm,4,width per hour,5,0.9008264462809917
+ERCO,lstm,4,width per hour,6,0.8953168044077136
+ERCO,lstm,4,width per hour,7,0.8980716253443526
+ERCO,lstm,4,width per hour,8,0.8925619834710744
+ERCO,lstm,4,width per hour,9,0.90633608815427
+ERCO,lstm,4,width per hour,10,0.9146005509641874
+ERCO,lstm,4,width per hour,11,0.9256198347107438
+ERCO,lstm,4,width per hour,12,0.9146005509641874
+ERCO,lstm,4,width per hour,13,0.90633608815427
+ERCO,lstm,4,width per hour,14,0.90633608815427
+ERCO,lstm,4,width per hour,15,0.90633608815427
+ERCO,lstm,4,width per hour,16,0.9035812672176309
+ERCO,lstm,4,width per hour,17,0.8925619834710744
+ERCO,lstm,4,width per hour,18,0.8870523415977961
+ERCO,lstm,4,width per hour,19,0.8815426997245179
+ERCO,lstm,4,width per hour,20,0.8980716253443526
+ERCO,lstm,4,width per hour,21,0.9008264462809917
+ERCO,lstm,4,width per hour,22,0.8815426997245179
+ERCO,lstm,4,width per hour,23,0.9035812672176309
+ERCO,mlp,0,one width,0,0.9228650137741047
+ERCO,mlp,0,one width,1,0.9340659340659341
+ERCO,mlp,0,one width,2,0.9419889502762431
+ERCO,mlp,0,one width,3,0.9366391184573003
+ERCO,mlp,0,one width,4,0.9338842975206612
+ERCO,mlp,0,one width,5,0.9256198347107438
+ERCO,mlp,0,one width,6,0.90633608815427
+ERCO,mlp,0,one width,7,0.8842975206611571
+ERCO,mlp,0,one width,8,0.9118457300275482
+ERCO,mlp,0,one width,9,0.9338842975206612
+ERCO,mlp,0,one width,10,0.9504132231404959
+ERCO,mlp,0,one width,11,0.9366391184573003
+ERCO,mlp,0,one width,12,0.931129476584022
+ERCO,mlp,0,one width,13,0.8898071625344353
+ERCO,mlp,0,one width,14,0.8484848484848485
+ERCO,mlp,0,one width,15,0.8209366391184573
+ERCO,mlp,0,one width,16,0.8044077134986226
+ERCO,mlp,0,one width,17,0.8319559228650137
+ERCO,mlp,0,one width,18,0.8402203856749312
+ERCO,mlp,0,one width,19,0.859504132231405
+ERCO,mlp,0,one width,20,0.8842975206611571
+ERCO,mlp,0,one width,21,0.8953168044077136
+ERCO,mlp,0,one width,22,0.9008264462809917
+ERCO,mlp,0,one width,23,0.931129476584022
+ERCO,mlp,0,width per hour,0,0.9146005509641874
+ERCO,mlp,0,width per hour,1,0.9093406593406593
+ERCO,mlp,0,width per hour,2,0.914364640883978
+ERCO,mlp,0,width per hour,3,0.9118457300275482
+ERCO,mlp,0,width per hour,4,0.9173553719008265
+ERCO,mlp,0,width per hour,5,0.8925619834710744
+ERCO,mlp,0,width per hour,6,0.8842975206611571
+ERCO,mlp,0,width per hour,7,0.9008264462809917
+ERCO,mlp,0,width per hour,8,0.8842975206611571
+ERCO,mlp,0,width per hour,9,0.8815426997245179
+ERCO,mlp,0,width per hour,10,0.9090909090909091
+ERCO,mlp,0,width per hour,11,0.9201101928374655
+ERCO,mlp,0,width per hour,12,0.9366391184573003
+ERCO,mlp,0,width per hour,13,0.9146005509641874
+ERCO,mlp,0,width per hour,14,0.9201101928374655
+ERCO,mlp,0,width per hour,15,0.9008264462809917
+ERCO,mlp,0,width per hour,16,0.8953168044077136
+ERCO,mlp,0,width per hour,17,0.8815426997245179
+ERCO,mlp,0,width per hour,18,0.8760330578512396
+ERCO,mlp,0,width per hour,19,0.8980716253443526
+ERCO,mlp,0,width per hour,20,0.8953168044077136
+ERCO,mlp,0,width per hour,21,0.8953168044077136
+ERCO,mlp,0,width per hour,22,0.8925619834710744
+ERCO,mlp,0,width per hour,23,0.9118457300275482
+ERCO,mlp,1,one width,0,0.9201101928374655
+ERCO,mlp,1,one width,1,0.9285714285714286
+ERCO,mlp,1,one width,2,0.93646408839779
+ERCO,mlp,1,one width,3,0.9393939393939394
+ERCO,mlp,1,one width,4,0.9393939393939394
+ERCO,mlp,1,one width,5,0.9338842975206612
+ERCO,mlp,1,one width,6,0.9035812672176309
+ERCO,mlp,1,one width,7,0.8815426997245179
+ERCO,mlp,1,one width,8,0.9228650137741047
+ERCO,mlp,1,one width,9,0.9476584022038568
+ERCO,mlp,1,one width,10,0.9449035812672176
+ERCO,mlp,1,one width,11,0.9338842975206612
+ERCO,mlp,1,one width,12,0.9201101928374655
+ERCO,mlp,1,one width,13,0.8870523415977961
+ERCO,mlp,1,one width,14,0.8512396694214877
+ERCO,mlp,1,one width,15,0.837465564738292
+ERCO,mlp,1,one width,16,0.8319559228650137
+ERCO,mlp,1,one width,17,0.8402203856749312
+ERCO,mlp,1,one width,18,0.8484848484848485
+ERCO,mlp,1,one width,19,0.859504132231405
+ERCO,mlp,1,one width,20,0.8898071625344353
+ERCO,mlp,1,one width,21,0.9008264462809917
+ERCO,mlp,1,one width,22,0.9146005509641874
+ERCO,mlp,1,one width,23,0.9256198347107438
+ERCO,mlp,1,width per hour,0,0.9008264462809917
+ERCO,mlp,1,width per hour,1,0.9093406593406593
+ERCO,mlp,1,width per hour,2,0.9060773480662984
+ERCO,mlp,1,width per hour,3,0.9228650137741047
+ERCO,mlp,1,width per hour,4,0.9201101928374655
+ERCO,mlp,1,width per hour,5,0.90633608815427
+ERCO,mlp,1,width per hour,6,0.8953168044077136
+ERCO,mlp,1,width per hour,7,0.9090909090909091
+ERCO,mlp,1,width per hour,8,0.8980716253443526
+ERCO,mlp,1,width per hour,9,0.90633608815427
+ERCO,mlp,1,width per hour,10,0.9146005509641874
+ERCO,mlp,1,width per hour,11,0.9201101928374655
+ERCO,mlp,1,width per hour,12,0.928374655647383
+ERCO,mlp,1,width per hour,13,0.9146005509641874
+ERCO,mlp,1,width per hour,14,0.9118457300275482
+ERCO,mlp,1,width per hour,15,0.90633608815427
+ERCO,mlp,1,width per hour,16,0.8953168044077136
+ERCO,mlp,1,width per hour,17,0.8870523415977961
+ERCO,mlp,1,width per hour,18,0.8870523415977961
+ERCO,mlp,1,width per hour,19,0.8842975206611571
+ERCO,mlp,1,width per hour,20,0.90633608815427
+ERCO,mlp,1,width per hour,21,0.9090909090909091
+ERCO,mlp,1,width per hour,22,0.8980716253443526
+ERCO,mlp,1,width per hour,23,0.8953168044077136
+ERCO,mlp,2,one width,0,0.9256198347107438
+ERCO,mlp,2,one width,1,0.9258241758241759
+ERCO,mlp,2,one width,2,0.930939226519337
+ERCO,mlp,2,one width,3,0.9421487603305785
+ERCO,mlp,2,one width,4,0.9421487603305785
+ERCO,mlp,2,one width,5,0.931129476584022
+ERCO,mlp,2,one width,6,0.9090909090909091
+ERCO,mlp,2,one width,7,0.8953168044077136
+ERCO,mlp,2,one width,8,0.928374655647383
+ERCO,mlp,2,one width,9,0.9338842975206612
+ERCO,mlp,2,one width,10,0.953168044077135
+ERCO,mlp,2,one width,11,0.9421487603305785
+ERCO,mlp,2,one width,12,0.9228650137741047
+ERCO,mlp,2,one width,13,0.8980716253443526
+ERCO,mlp,2,one width,14,0.8677685950413223
+ERCO,mlp,2,one width,15,0.8429752066115702
+ERCO,mlp,2,one width,16,0.8484848484848485
+ERCO,mlp,2,one width,17,0.8402203856749312
+ERCO,mlp,2,one width,18,0.8429752066115702
+ERCO,mlp,2,one width,19,0.8484848484848485
+ERCO,mlp,2,one width,20,0.8842975206611571
+ERCO,mlp,2,one width,21,0.8953168044077136
+ERCO,mlp,2,one width,22,0.9035812672176309
+ERCO,mlp,2,one width,23,0.9173553719008265
+ERCO,mlp,2,width per hour,0,0.9035812672176309
+ERCO,mlp,2,width per hour,1,0.9065934065934066
+ERCO,mlp,2,width per hour,2,0.9060773480662984
+ERCO,mlp,2,width per hour,3,0.8953168044077136
+ERCO,mlp,2,width per hour,4,0.9118457300275482
+ERCO,mlp,2,width per hour,5,0.9008264462809917
+ERCO,mlp,2,width per hour,6,0.90633608815427
+ERCO,mlp,2,width per hour,7,0.8870523415977961
+ERCO,mlp,2,width per hour,8,0.8842975206611571
+ERCO,mlp,2,width per hour,9,0.9035812672176309
+ERCO,mlp,2,width per hour,10,0.9146005509641874
+ERCO,mlp,2,width per hour,11,0.9256198347107438
+ERCO,mlp,2,width per hour,12,0.9449035812672176
+ERCO,mlp,2,width per hour,13,0.9201101928374655
+ERCO,mlp,2,width per hour,14,0.9090909090909091
+ERCO,mlp,2,width per hour,15,0.8815426997245179
+ERCO,mlp,2,width per hour,16,0.8870523415977961
+ERCO,mlp,2,width per hour,17,0.8925619834710744
+ERCO,mlp,2,width per hour,18,0.8787878787878788
+ERCO,mlp,2,width per hour,19,0.8622589531680441
+ERCO,mlp,2,width per hour,20,0.9035812672176309
+ERCO,mlp,2,width per hour,21,0.8953168044077136
+ERCO,mlp,2,width per hour,22,0.8953168044077136
+ERCO,mlp,2,width per hour,23,0.9035812672176309
+ERCO,mlp,3,one width,0,0.9338842975206612
+ERCO,mlp,3,one width,1,0.9423076923076923
+ERCO,mlp,3,one width,2,0.9392265193370166
+ERCO,mlp,3,one width,3,0.9393939393939394
+ERCO,mlp,3,one width,4,0.9366391184573003
+ERCO,mlp,3,one width,5,0.9338842975206612
+ERCO,mlp,3,one width,6,0.8953168044077136
+ERCO,mlp,3,one width,7,0.8980716253443526
+ERCO,mlp,3,one width,8,0.9256198347107438
+ERCO,mlp,3,one width,9,0.9476584022038568
+ERCO,mlp,3,one width,10,0.9559228650137741
+ERCO,mlp,3,one width,11,0.9421487603305785
+ERCO,mlp,3,one width,12,0.9201101928374655
+ERCO,mlp,3,one width,13,0.8925619834710744
+ERCO,mlp,3,one width,14,0.8815426997245179
+ERCO,mlp,3,one width,15,0.8539944903581267
+ERCO,mlp,3,one width,16,0.8319559228650137
+ERCO,mlp,3,one width,17,0.8512396694214877
+ERCO,mlp,3,one width,18,0.8622589531680441
+ERCO,mlp,3,one width,19,0.8705234159779615
+ERCO,mlp,3,one width,20,0.8980716253443526
+ERCO,mlp,3,one width,21,0.9008264462809917
+ERCO,mlp,3,one width,22,0.9008264462809917
+ERCO,mlp,3,one width,23,0.9090909090909091
+ERCO,mlp,3,width per hour,0,0.9008264462809917
+ERCO,mlp,3,width per hour,1,0.8956043956043956
+ERCO,mlp,3,width per hour,2,0.9088397790055248
+ERCO,mlp,3,width per hour,3,0.9201101928374655
+ERCO,mlp,3,width per hour,4,0.90633608815427
+ERCO,mlp,3,width per hour,5,0.8953168044077136
+ERCO,mlp,3,width per hour,6,0.90633608815427
+ERCO,mlp,3,width per hour,7,0.9035812672176309
+ERCO,mlp,3,width per hour,8,0.8842975206611571
+ERCO,mlp,3,width per hour,9,0.9035812672176309
+ERCO,mlp,3,width per hour,10,0.9146005509641874
+ERCO,mlp,3,width per hour,11,0.931129476584022
+ERCO,mlp,3,width per hour,12,0.9201101928374655
+ERCO,mlp,3,width per hour,13,0.9173553719008265
+ERCO,mlp,3,width per hour,14,0.90633608815427
+ERCO,mlp,3,width per hour,15,0.9090909090909091
+ERCO,mlp,3,width per hour,16,0.9035812672176309
+ERCO,mlp,3,width per hour,17,0.8953168044077136
+ERCO,mlp,3,width per hour,18,0.9008264462809917
+ERCO,mlp,3,width per hour,19,0.8898071625344353
+ERCO,mlp,3,width per hour,20,0.90633608815427
+ERCO,mlp,3,width per hour,21,0.8953168044077136
+ERCO,mlp,3,width per hour,22,0.8980716253443526
+ERCO,mlp,3,width per hour,23,0.8925619834710744
+ERCO,mlp,4,one width,0,0.9366391184573003
+ERCO,mlp,4,one width,1,0.9423076923076923
+ERCO,mlp,4,one width,2,0.9419889502762431
+ERCO,mlp,4,one width,3,0.9476584022038568
+ERCO,mlp,4,one width,4,0.9449035812672176
+ERCO,mlp,4,one width,5,0.9421487603305785
+ERCO,mlp,4,one width,6,0.9035812672176309
+ERCO,mlp,4,one width,7,0.9008264462809917
+ERCO,mlp,4,one width,8,0.9256198347107438
+ERCO,mlp,4,one width,9,0.9476584022038568
+ERCO,mlp,4,one width,10,0.9586776859504132
+ERCO,mlp,4,one width,11,0.9449035812672176
+ERCO,mlp,4,one width,12,0.9201101928374655
+ERCO,mlp,4,one width,13,0.8842975206611571
+ERCO,mlp,4,one width,14,0.8732782369146006
+ERCO,mlp,4,one width,15,0.8512396694214877
+ERCO,mlp,4,one width,16,0.8484848484848485
+ERCO,mlp,4,one width,17,0.8484848484848485
+ERCO,mlp,4,one width,18,0.8567493112947658
+ERCO,mlp,4,one width,19,0.8842975206611571
+ERCO,mlp,4,one width,20,0.8980716253443526
+ERCO,mlp,4,one width,21,0.8925619834710744
+ERCO,mlp,4,one width,22,0.8925619834710744
+ERCO,mlp,4,one width,23,0.9146005509641874
+ERCO,mlp,4,width per hour,0,0.9090909090909091
+ERCO,mlp,4,width per hour,1,0.9093406593406593
+ERCO,mlp,4,width per hour,2,0.9005524861878453
+ERCO,mlp,4,width per hour,3,0.8980716253443526
+ERCO,mlp,4,width per hour,4,0.90633608815427
+ERCO,mlp,4,width per hour,5,0.9118457300275482
+ERCO,mlp,4,width per hour,6,0.9146005509641874
+ERCO,mlp,4,width per hour,7,0.9008264462809917
+ERCO,mlp,4,width per hour,8,0.90633608815427
+ERCO,mlp,4,width per hour,9,0.9228650137741047
+ERCO,mlp,4,width per hour,10,0.9201101928374655
+ERCO,mlp,4,width per hour,11,0.9173553719008265
+ERCO,mlp,4,width per hour,12,0.9338842975206612
+ERCO,mlp,4,width per hour,13,0.9228650137741047
+ERCO,mlp,4,width per hour,14,0.9008264462809917
+ERCO,mlp,4,width per hour,15,0.9008264462809917
+ERCO,mlp,4,width per hour,16,0.8925619834710744
+ERCO,mlp,4,width per hour,17,0.8953168044077136
+ERCO,mlp,4,width per hour,18,0.9090909090909091
+ERCO,mlp,4,width per hour,19,0.90633608815427
+ERCO,mlp,4,width per hour,20,0.90633608815427
+ERCO,mlp,4,width per hour,21,0.8898071625344353
+ERCO,mlp,4,width per hour,22,0.8925619834710744
+ERCO,mlp,4,width per hour,23,0.9035812672176309
+ERCO,ridge,0,one width,0,0.9256198347107438
+ERCO,ridge,0,one width,1,0.9258241758241759
+ERCO,ridge,0,one width,2,0.9419889502762431
+ERCO,ridge,0,one width,3,0.9421487603305785
+ERCO,ridge,0,one width,4,0.9366391184573003
+ERCO,ridge,0,one width,5,0.9256198347107438
+ERCO,ridge,0,one width,6,0.8953168044077136
+ERCO,ridge,0,one width,7,0.8622589531680441
+ERCO,ridge,0,one width,8,0.9090909090909091
+ERCO,ridge,0,one width,9,0.9256198347107438
+ERCO,ridge,0,one width,10,0.9421487603305785
+ERCO,ridge,0,one width,11,0.9338842975206612
+ERCO,ridge,0,one width,12,0.9146005509641874
+ERCO,ridge,0,one width,13,0.8760330578512396
+ERCO,ridge,0,one width,14,0.8622589531680441
+ERCO,ridge,0,one width,15,0.8429752066115702
+ERCO,ridge,0,one width,16,0.8292011019283747
+ERCO,ridge,0,one width,17,0.8292011019283747
+ERCO,ridge,0,one width,18,0.8292011019283747
+ERCO,ridge,0,one width,19,0.8484848484848485
+ERCO,ridge,0,one width,20,0.8732782369146006
+ERCO,ridge,0,one width,21,0.8980716253443526
+ERCO,ridge,0,one width,22,0.9008264462809917
+ERCO,ridge,0,one width,23,0.9118457300275482
+ERCO,ridge,0,width per hour,0,0.8925619834710744
+ERCO,ridge,0,width per hour,1,0.9010989010989011
+ERCO,ridge,0,width per hour,2,0.9116022099447514
+ERCO,ridge,0,width per hour,3,0.8953168044077136
+ERCO,ridge,0,width per hour,4,0.9035812672176309
+ERCO,ridge,0,width per hour,5,0.8925619834710744
+ERCO,ridge,0,width per hour,6,0.8953168044077136
+ERCO,ridge,0,width per hour,7,0.8732782369146006
+ERCO,ridge,0,width per hour,8,0.8815426997245179
+ERCO,ridge,0,width per hour,9,0.8787878787878788
+ERCO,ridge,0,width per hour,10,0.8980716253443526
+ERCO,ridge,0,width per hour,11,0.9201101928374655
+ERCO,ridge,0,width per hour,12,0.9256198347107438
+ERCO,ridge,0,width per hour,13,0.9146005509641874
+ERCO,ridge,0,width per hour,14,0.9146005509641874
+ERCO,ridge,0,width per hour,15,0.9118457300275482
+ERCO,ridge,0,width per hour,16,0.9035812672176309
+ERCO,ridge,0,width per hour,17,0.8898071625344353
+ERCO,ridge,0,width per hour,18,0.8980716253443526
+ERCO,ridge,0,width per hour,19,0.8787878787878788
+ERCO,ridge,0,width per hour,20,0.9008264462809917
+ERCO,ridge,0,width per hour,21,0.8953168044077136
+ERCO,ridge,0,width per hour,22,0.8815426997245179
+ERCO,ridge,0,width per hour,23,0.8980716253443526

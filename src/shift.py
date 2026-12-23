@@ -30,7 +30,7 @@ def job(a):
     region, seed = a; torch.set_num_threads(1)
     d, sc, Z, t = T.load(region); tr = d["masks"]["train"]; va = d["masks"]["val"]
     runs = pd.read_csv(D.ROOT / "results" / "runs.csv")
-    cfg = lambda m: json.loads(runs.query("region==@region and model==@m and seed==@seed").cfg.iloc[0])
+    cfg = lambda m: json.loads(runs[(runs.region == region) & (runs.model == m) & (runs.seed == seed)].cfg.iloc[0])
     models = {}
     for tag in ("hybrid", "mlp", "swap"):
         m = T.build(tag, Z.shape[1], cfg(tag))
